@@ -436,6 +436,22 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   .ins-logo{height:44px;display:grid;place-items:center;width:100%}
   .ins-logo{height:52px}.ins-logo img{max-height:48px;max-width:86%;width:auto;height:auto;object-fit:contain}
   .ins-name{margin:4px 0 0;font-size:.78rem;color:var(--muted);line-height:1.3}
+  .cx-grid{display:grid;gap:12px;margin-top:28px;grid-template-columns:1fr}
+  @media(min-width:640px){.cx-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.cx-grid{grid-template-columns:repeat(3,1fr)}}
+  .cx-card{background:var(--surface);border-radius:var(--radius);padding:20px 18px;display:flex;flex-direction:column;gap:6px}
+  .cx-card b{font-size:1rem;letter-spacing:-.01em}
+  .cx-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.4}
+  .cx-ic{width:40px;height:40px;border-radius:12px;background:#fff;color:var(--magenta);display:grid;place-items:center;margin-bottom:4px}
+  .cx-cta{text-align:center;margin-top:24px}.cx-cta .fine{margin-top:12px}
+  .ns-logo{display:block;height:auto;width:min(210px,56vw);margin:0 auto 14px;opacity:.9}
+  .ins-nopay{display:inline-block;margin-top:16px!important;background:var(--surface);border-radius:18px;padding:12px 18px;font-size:.98rem!important;color:var(--text)!important}
+  .ins-nopay b{color:var(--magenta)}
+  .deco-x{position:relative;isolation:isolate}
+  .deco-x::before{content:"";position:absolute;width:86px;height:146px;background:url(img/brand/nexsmile-x.png) center/contain no-repeat;opacity:.55;pointer-events:none;z-index:-1}
+  .deco-r::before{right:2%;top:28px;transform:rotate(14deg)}
+  .deco-l::before{left:1%;top:40px;transform:rotate(-12deg)}
+  @media(max-width:700px){.deco-x::before{width:48px;height:82px;opacity:.4}}
   .ins-other{text-align:center;font-size:.92rem;color:var(--muted);margin:14px auto 0;max-width:560px}
   
   .ins-word{font-weight:700;font-size:1.05rem;letter-spacing:-.02em;line-height:1.15}
@@ -689,7 +705,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
       <a href="#resenas">Reseñas</a>
       <a href="#sucursales">Sucursales</a>
     </nav>
-    <div class="nav-ctas"><div data-i18n-a="aria-label:3" class="lang-sw" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a data-i18n="1" class="btn btn-ghost btn-sm nav-scan" id="btn-nexscan-nav" data-conversion="true" href="#nexscan" data-scan>Consulta digital</a><a data-i18n="2" class="btn btn-magenta btn-sm" id="btn-agendar-nav" data-conversion="true" href="#agendar">Agendar</a></div>
+    <div class="nav-ctas"><div data-i18n-a="aria-label:3" class="lang-sw" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a data-i18n="1" class="btn btn-ghost btn-sm nav-scan" id="btn-nexscan-nav" data-conversion="true" href="#nexscan" data-scan>Revísate gratis</a><a data-i18n="2" class="btn btn-magenta btn-sm" id="btn-agendar-nav" data-conversion="true" href="#agendar">Agendar</a></div>
   </div>
 </header>
 
@@ -708,7 +724,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
     </div>
     <p data-i18n="9" class="signature in-5">“Así, brillantemente fácil.”<span>Método NexSmile</span></p>
     <div class="hero-ctas in-6">
-      <a data-i18n="10" class="btn btn-magenta btn-orb" id="btn-nexscan-hero" data-conversion="true" href="#nexscan" data-scan><span class="scan-orb btn-orb-dot" aria-hidden="true"></span>Conoce tu boca gratis</a>
+      <a data-i18n="10" class="btn btn-magenta btn-orb" id="btn-nexscan-hero" data-conversion="true" href="#nexscan" data-scan><span class="scan-orb btn-orb-dot" aria-hidden="true"></span>Revísate gratis</a>
       <a data-i18n="11" class="btn btn-ghost" id="btn-agendar-ruta-hero" data-conversion="true" href="#agendar">Agendar mi Ruta Molar</a>
     </div>
     <ul class="trust in-6">
@@ -893,7 +909,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
         <video data-i18n-a="aria-label:13" src="testimonio-1.mp4" poster="img/43c7b77187.jpg" controls playsinline preload="none" aria-label="Testimonio en video de un paciente de Molar Company"></video>
         <video data-i18n-a="aria-label:14" src="testimonio-2.mp4" poster="img/16040ad1ea.jpg" controls playsinline preload="none" aria-label="Testimonio en video de una paciente de Molar Company"></video>
       </div>
-      <p data-i18n="66" class="happy-sub">Testimonios reales de pacientes de Molar. Dale play con sonido.</p>
+      <p data-i18n="66" class="happy-sub">Testimonios reales de pacientes Molar.</p>
       <p data-i18n="67" class="swipe-hint">Desliza para ver más →</p>
       <div class="results">
         <p data-i18n="68" class="happy-title">Resultados reales.</p>
@@ -966,35 +982,35 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   </section>
 
   <!-- CÓMO FUNCIONA EL MÉTODO NEXSMILE -->
-  <section class="block wrap" id="como">
+  <section class="block wrap deco-x deco-r" id="como">
     <div class="sec-head center reveal">
-      <p data-i18n="82" class="eyebrow">El Método NexSmile</p>
-      <h2 data-i18n="83">Comprende. Entiende. Resuelve.</h2>
-      <p data-i18n="84">Aquí no improvisamos. Cada paciente pasa por los mismos cuatro pasos, en el mismo orden. Así funciona nuestro método, y por eso es tan efectivo.</p>
+      <img data-i18n-a="alt:31" class="ns-logo" src="img/brand/nexsmile-by-molar.png" alt="Método NexSmile by Molar Company" width="320" height="86" loading="lazy" decoding="async">
+      <h2 data-i18n="82">Comprende. Entiende. Resuelve.</h2>
+      <p data-i18n="83">Aquí no improvisamos. Cada paciente pasa por los mismos cuatro pasos, en el mismo orden. Así funciona nuestro método, y por eso es tan efectivo.</p>
     </div>
     <div class="cer reveal">
       <a class="cer-card" href="#nexscan" data-scan>
         <span class="cer-n">1</span>
-        <h3 data-i18n="85">Comprende tu boca</h3>
-        <p data-i18n="86">Primero, tú. Haz tu <b>Consulta Digital NexScan</b>: 2 minutos, gratis y desde aquí. Llegas sabiendo por dónde empezar.</p>
+        <h3 data-i18n="84">Comprende tu boca</h3>
+        <p data-i18n="85">Primero, tú. Revísate con el <b>NexScan</b>: 2 minutos, gratis y desde tu celular. Llegas sabiendo por dónde empezar.</p>
         <span class="cer-go">Hacerla ahora</span>
       </a>
       <a class="cer-card" href="#ruta">
         <span class="cer-n">2</span>
-        <h3 data-i18n="87">Entiende por qué pasó</h3>
-        <p data-i18n="88">Nadie trata lo que no ha diagnosticado. En tu <b>Ruta Molar</b> revisamos 50 puntos con cámara en pantalla: qué tienes, por qué pasó, qué va primero y cuánto cuesta.</p>
+        <h3 data-i18n="86">Entiende por qué pasó</h3>
+        <p data-i18n="87">Nadie trata lo que no ha diagnosticado. En tu <b>Ruta Molar</b> revisamos 50 puntos con cámara en pantalla: qué tienes, por qué pasó, qué va primero y cuánto cuesta.</p>
         <span class="cer-go">Ver la Ruta Molar · $1,000</span>
       </a>
       <a class="cer-card" href="#formas-pago">
         <span class="cer-n">3</span>
-        <h3 data-i18n="89">Resuelve con un plan</h3>
-        <p data-i18n="90">Tu tratamiento completo, en orden y de una vez. <b>Una sola inversión</b>, clara y por escrito desde el principio.</p>
+        <h3 data-i18n="88">Resuelve con un plan</h3>
+        <p data-i18n="89">Tu tratamiento completo, en orden y de una vez. <b>Una sola inversión</b>, clara y por escrito desde el principio.</p>
         <span class="cer-go">Conoce nuestras formas de pago</span>
       </a>
       <a class="cer-card" href="#precio">
         <span class="cer-n">4</span>
-        <h3 data-i18n="91">Cuidamos tu inversión</h3>
-        <p data-i18n="92">Tu <b>Garantía Molar por escrito</b> y tu mantenimiento cada 6 meses. Lo que invertiste en tu sonrisa, se cuida.</p>
+        <h3 data-i18n="90">Cuidamos tu inversión</h3>
+        <p data-i18n="91">Tu <b>Garantía Molar por escrito</b> y tu mantenimiento cada 6 meses. Lo que invertiste en tu sonrisa, se cuida.</p>
         <span class="cer-go">Ver la garantía</span>
       </a>
     </div>
@@ -1003,55 +1019,55 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   <!-- NUESTRA REGLA — manifiesto -->
   <section class="block wrap" id="regla">
     <div class="rule reveal">
-      <p data-i18n="93" class="eyebrow">Nuestra regla</p>
-      <h2 data-i18n="94">Este es nuestro método.<br><span class="hl">Y no lo cambiamos.</span></h2>
-      <p data-i18n="95" class="rule-lead">Ni por prisa, ni por precio, ni porque “solo es una muelita”. Lleva años funcionando en Juárez y lo respaldan nuestros pacientes y todas nuestras reseñas.</p>
+      <p data-i18n="92" class="eyebrow">Nuestra regla</p>
+      <h2 data-i18n="93">Este es nuestro método.<br><span class="hl">Y no lo cambiamos.</span></h2>
+      <p data-i18n="94" class="rule-lead">Ni por prisa, ni por precio, ni porque “solo es una muelita”. Lleva años funcionando en Juárez y lo respaldan nuestros pacientes y todas nuestras reseñas.</p>
       <div class="rule-qa">
-        <p data-i18n="96" class="q">“¿Y si solo quiero que me arreglen un diente?”</p>
-        <p data-i18n="97" class="a">Te lo arreglamos. Pero primero, tu Ruta Molar. Tratar un diente sin ver tu boca completa es adivinar, <b>y aquí no adivinamos.</b></p>
+        <p data-i18n="95" class="q">“¿Y si solo quiero que me arreglen un diente?”</p>
+        <p data-i18n="96" class="a">Te lo arreglamos. Pero primero, tu Ruta Molar. Tratar un diente sin ver tu boca completa es adivinar, <b>y aquí no adivinamos.</b></p>
       </div>
       <div class="rule-proof">
-        <div data-i18n="98"><b>2012</b><span>en Ciudad Juárez</span></div>
-        <div data-i18n="99"><b>4.9 ★</b><span>337 opiniones en Google</span></div>
-        <div data-i18n="100"><b>UNAM</b><span>cirujanos dentistas egresados</span></div>
-        <div data-i18n="101"><b>1 método</b><span>el mismo, para cada paciente</span></div>
+        <div data-i18n="97"><b>2012</b><span>en Ciudad Juárez</span></div>
+        <div data-i18n="98"><b>4.9 ★</b><span>337 opiniones en Google</span></div>
+        <div data-i18n="99"><b>UNAM</b><span>cirujanos dentistas egresados</span></div>
+        <div data-i18n="100"><b>1 método</b><span>el mismo, para cada paciente</span></div>
       </div>
       <div class="founders">
-        <img data-i18n-a="alt:31" src="img/6c5213cf71.jpg" alt="Dr. Jorge López Juárez y Dra. Magaly Franco, creadores del Método NexSmile, en Black Magazine" loading="lazy" decoding="async">
+        <img data-i18n-a="alt:32" src="img/6c5213cf71.jpg" alt="Dr. Jorge López Juárez y Dra. Magaly Franco, creadores del Método NexSmile, en Black Magazine" loading="lazy" decoding="async">
         <div>
-          <p data-i18n="102" class="eyebrow" style="text-align:left">Fundadores</p>
-          <h3 data-i18n="103">Dr. Jorge López Juárez<br>y Dra. Magaly Franco</h3>
-          <p data-i18n="104">Cirujanos dentistas egresados de la UNAM. En Ciudad Juárez desde 2012. Creadores del Método NexSmile, el mismo que hoy aplica todo el equipo en la red de clínicas Molar Company.</p>
+          <p data-i18n="101" class="eyebrow" style="text-align:left">Fundadores</p>
+          <h3 data-i18n="102">Dr. Jorge López Juárez<br>y Dra. Magaly Franco</h3>
+          <p data-i18n="103">Cirujanos dentistas egresados de la UNAM. En Ciudad Juárez desde 2012. Creadores del Método NexSmile, el mismo que hoy aplica todo el equipo en la red de clínicas Molar Company.</p>
         </div>
       </div>
-      <div class="hero-ctas"><a data-i18n="105" class="btn btn-magenta" id="btn-agendar-metodo" data-conversion="true" href="#agendar">Quiero que me atiendan así</a><a data-i18n="106" class="prod-more" href="#ruta">Ver la Ruta Molar <span aria-hidden="true">›</span></a></div>
+      <div class="hero-ctas"><a data-i18n="104" class="btn btn-magenta" id="btn-agendar-metodo" data-conversion="true" href="#agendar">Quiero que me atiendan así</a><a data-i18n="105" class="prod-more" href="#ruta">Ver la Ruta Molar <span aria-hidden="true">›</span></a></div>
     </div>
   </section>
 
   <!-- EN LOS MEDIOS -->
   <section class="block wrap" id="medios">
     <div class="sec-head center reveal">
-      <p data-i18n="107" class="eyebrow">En los medios</p>
-      <h2 data-i18n="108">Nos has visto y escuchado.</h2>
-      <p data-i18n="109">Hablamos del Método NexSmile en EXA 98.3 y nos ha cubierto Black Magazine. Lo que decimos en los medios es lo mismo que hacemos en el sillón.</p>
+      <p data-i18n="106" class="eyebrow">En los medios</p>
+      <h2 data-i18n="107">Nos has visto y escuchado.</h2>
+      <p data-i18n="108">Hablamos del Método NexSmile en EXA 98.3 y nos ha cubierto Black Magazine. Lo que decimos en los medios es lo mismo que hacemos en el sillón.</p>
     </div>
     <div class="media-row reveal">
-      <img data-i18n-a="alt:32" src="img/f8bbbfc3ee.jpg" alt="El Dr. Jorge López Juárez al aire en la cabina de radio" loading="lazy" decoding="async">
-      <img data-i18n-a="alt:33" src="img/0365ca7270.jpg" alt="El Dr. Jorge López Juárez en la cabina de EXA" loading="lazy" decoding="async">
-      <img data-i18n-a="alt:34" src="img/28b9116f0b.jpg" alt="El Dr. Jorge López Juárez en las instalaciones de EXA 98.3" loading="lazy" decoding="async">
+      <img data-i18n-a="alt:33" src="img/f8bbbfc3ee.jpg" alt="El Dr. Jorge López Juárez al aire en la cabina de radio" loading="lazy" decoding="async">
+      <img data-i18n-a="alt:34" src="img/0365ca7270.jpg" alt="El Dr. Jorge López Juárez en la cabina de EXA" loading="lazy" decoding="async">
+      <img data-i18n-a="alt:35" src="img/28b9116f0b.jpg" alt="El Dr. Jorge López Juárez en las instalaciones de EXA 98.3" loading="lazy" decoding="async">
     </div>
   </section>
 
   <!-- CONSULTA DIGITAL NEXSCAN — presentación tipo producto -->
   <section class="block" id="nexscan">
     <div class="wrap prod reveal">
-      <p data-i18n="110" class="prod-new">Nuevo</p>
+      <p data-i18n="109" class="prod-new">Nuevo</p>
       <h2 class="prod-name">NexScan</h2>
-      <p data-i18n="111" class="prod-tag">Tu boca, en 2 minutos.</p>
-      <p data-i18n="112" class="prod-sub">La Consulta Digital de Molar. Contestas aquí mismo, sin descargar nada, y recibes tu semáforo bucal al momento. Gratis.</p>
+      <p data-i18n="110" class="prod-tag">Tu boca, en 2 minutos.</p>
+      <p data-i18n="111" class="prod-sub">Revísate gratis desde tu celular, sin salir de casa. Contestas aquí mismo, sin descargar nada, y recibes tu semáforo bucal al momento.</p>
       <div class="prod-links">
-        <a data-i18n="113" class="btn btn-magenta btn-orb" href="#scanApp" id="btn-nexscan-inicio" data-conversion="true"><span class="scan-orb btn-orb-dot" aria-hidden="true"></span>Empezar gratis</a>
-        <a data-i18n="114" class="prod-more" href="#prodFeats">Cómo funciona <span aria-hidden="true">›</span></a>
+        <a data-i18n="112" class="btn btn-magenta btn-orb" href="#scanApp" id="btn-nexscan-inicio" data-conversion="true"><span class="scan-orb btn-orb-dot" aria-hidden="true"></span>Empezar gratis</a>
+        <a data-i18n="113" class="prod-more" href="#prodFeats">Cómo funciona <span aria-hidden="true">›</span></a>
       </div>
     </div>
     <div class="wrap">
@@ -1062,57 +1078,57 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
         </div>
       </div>
       <div class="prod-feats reveal" id="prodFeats">
-        <div data-i18n="115"><b>2 min</b><span>11 preguntas de un toque, sin palabras raras.</span></div>
-        <div data-i18n="116"><b>Semáforo</b><span>Tu resultado al momento: qué conviene revisar primero.</span></div>
-        <div data-i18n="117"><b>WhatsApp</b><span>Te lo guardas en tu celular para tenerlo a la mano.</span></div>
+        <div data-i18n="114"><b>2 min</b><span>11 preguntas de un toque, sin palabras raras.</span></div>
+        <div data-i18n="115"><b>Semáforo</b><span>Tu resultado al momento: qué conviene revisar primero.</span></div>
+        <div data-i18n="116"><b>WhatsApp</b><span>Te lo guardas en tu celular para tenerlo a la mano.</span></div>
       </div>
-      <p data-i18n="118" class="fine" style="text-align:center;margin-top:20px">Herramienta educativa: no es un diagnóstico ni sustituye una revisión profesional.</p>
+      <p data-i18n="117" class="fine" style="text-align:center;margin-top:20px">Herramienta educativa: no es un diagnóstico ni sustituye una revisión profesional.</p>
     </div>
   </section>
 
   <!-- RUTA MOLAR -->
   <section class="block wrap" id="ruta">
     <div class="sec-head reveal">
-      <h2 data-i18n="119">La Ruta Molar, paso a paso.</h2>
-      <p data-i18n="120">Así trabajamos con cada paciente, sin saltarnos pasos. Primero tu Ruta con un doctor de Molar; el especialista entra solo cuando tu plan lo pide.</p>
+      <h2 data-i18n="118">La Ruta Molar, paso a paso.</h2>
+      <p data-i18n="119">Así trabajamos con cada paciente, sin saltarnos pasos. Primero tu Ruta con un doctor de Molar; el especialista entra solo cuando tu plan lo pide.</p>
     </div>
     <div class="ruta reveal">
-      <div data-i18n-a="aria-label:35" class="steps" id="steps" aria-label="Pasos de la Ruta Molar"></div>
+      <div data-i18n-a="aria-label:36" class="steps" id="steps" aria-label="Pasos de la Ruta Molar"></div>
       <div class="step-panel" aria-live="polite">
         <div>
           <span class="tag" id="panelTag"></span>
           <h3 id="panelTitle" style="margin-top:16px"></h3>
           <p id="panelText"></p>
         </div>
-        <div><a data-i18n="121" class="btn btn-magenta" id="btn-agendar-ruta" data-conversion="true" href="#agendar">Empezar mi Ruta</a></div>
+        <div><a data-i18n="120" class="btn btn-magenta" id="btn-agendar-ruta" data-conversion="true" href="#agendar">Empezar mi Ruta</a></div>
       </div>
     </div>
 
     <div class="semaforo reveal">
       <div class="sem-card sem-red">
         <div class="sem-dot" aria-hidden="true"></div>
-        <h3 data-i18n="122">Rojo — Urge</h3>
-        <p data-i18n="123">Lo que no puede esperar porque empeora, duele o sale más caro después.</p>
-        <ul><li data-i18n="124">Dolor o infección</li><li data-i18n="125">Caries profunda</li><li data-i18n="126">Diente fracturado</li></ul>
+        <h3 data-i18n="121">Rojo — Urge</h3>
+        <p data-i18n="122">Lo que no puede esperar porque empeora, duele o sale más caro después.</p>
+        <ul><li data-i18n="123">Dolor o infección</li><li data-i18n="124">Caries profunda</li><li data-i18n="125">Diente fracturado</li></ul>
       </div>
       <div class="sem-card sem-amber">
         <div class="sem-dot" aria-hidden="true"></div>
-        <h3 data-i18n="127">Amarillo — Se programa</h3>
-        <p data-i18n="128">Lo que conviene atender en este plan, en orden, sin que se vuelva urgencia.</p>
-        <ul><li data-i18n="129">Resinas y coronas pendientes</li><li data-i18n="130">Endodoncia programada</li><li data-i18n="131">Tratamiento de encías</li></ul>
+        <h3 data-i18n="126">Amarillo — Se programa</h3>
+        <p data-i18n="127">Lo que conviene atender en este plan, en orden, sin que se vuelva urgencia.</p>
+        <ul><li data-i18n="128">Resinas y coronas pendientes</li><li data-i18n="129">Endodoncia programada</li><li data-i18n="130">Tratamiento de encías</li></ul>
       </div>
       <div class="sem-card sem-green">
         <div class="sem-dot" aria-hidden="true"></div>
-        <h3 data-i18n="132">Verde — Puede esperar</h3>
-        <p data-i18n="133">Lo estético o preventivo que entra cuando tú decidas. Sin presión.</p>
-        <ul><li data-i18n="134">Blanqueamiento</li><li data-i18n="135">Diseño de sonrisa</li><li data-i18n="136">Mantenimiento cada 6 meses</li></ul>
+        <h3 data-i18n="131">Verde — Puede esperar</h3>
+        <p data-i18n="132">Lo estético o preventivo que entra cuando tú decidas. Sin presión.</p>
+        <ul><li data-i18n="133">Blanqueamiento</li><li data-i18n="134">Diseño de sonrisa</li><li data-i18n="135">Mantenimiento cada 6 meses</li></ul>
       </div>
     </div>
 
     <div class="photo-row single reveal">
       <figure>
-        <img data-i18n-a="alt:36" src="img/24841de8ac.jpg" alt="Consultorio de Molar Company con el letrero Sonríe Chingón, sin llorar en el sillón" loading="lazy" decoding="async" />
-        <figcaption data-i18n="137">Así se ve tu consulta en Molar</figcaption>
+        <img data-i18n-a="alt:37" src="img/24841de8ac.jpg" alt="Consultorio de Molar Company con el letrero Sonríe Chingón, sin llorar en el sillón" loading="lazy" decoding="async" />
+        <figcaption data-i18n="136">Así se ve tu consulta en Molar</figcaption>
       </figure>
     </div>
   </section>
@@ -1120,31 +1136,31 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   <!-- RITMO -->
   <section class="block wrap">
     <div class="ritmo reveal">
-      <h2 data-i18n="138">Rápido. En orden.<br><span class="hl">Con fechas desde el día uno.</span></h2>
-      <p data-i18n="139">Desde tu primera visita te entregamos tu itinerario: las fechas, los tratamientos y la duración de cada cita. Menos vueltas al sillón y sin tratamientos que se alargan por meses. ¿Vienes de Estados Unidos? Podemos atenderte en una semana.</p>
-      <div class="hero-ctas"><a data-i18n="140" class="btn btn-magenta" id="btn-agendar-itinerario" data-conversion="true" href="#agendar">Quiero mi itinerario</a></div>
+      <h2 data-i18n="137">Rápido. En orden.<br><span class="hl">Con fechas desde el día uno.</span></h2>
+      <p data-i18n="138">Desde tu primera visita te entregamos tu itinerario: las fechas, los tratamientos y la duración de cada cita. Menos vueltas al sillón y sin tratamientos que se alargan por meses. ¿Vienes de Estados Unidos? Podemos atenderte en una semana.</p>
+      <div class="hero-ctas"><a data-i18n="139" class="btn btn-magenta" id="btn-agendar-itinerario" data-conversion="true" href="#agendar">Quiero mi itinerario</a></div>
     </div>
   </section>
 
   <!-- TRATAMIENTOS -->
   <section class="block wrap" id="tratamientos">
     <div class="sec-head reveal">
-      <h2 data-i18n="141">Tratamientos, en palabras simples.</h2>
-      <p data-i18n="142">Esto es lo que ganas con cada uno. Pero el orden no lo decide un menú ni un vendedor: te lo da tu Ruta Molar.</p>
+      <h2 data-i18n="140">Tratamientos, en palabras simples.</h2>
+      <p data-i18n="141">Esto es lo que ganas con cada uno. Pero el orden no lo decide un menú ni un vendedor: te lo da tu Ruta Molar.</p>
     </div>
     <div class="treat-grid reveal">
-      <a class="treat" href="#agendar" data-motivo="Limpieza"><span class="bar"></span><h3 data-i18n="143">Limpieza</h3><p data-i18n="144">Encías sanas y aliento fresco. La base de todo lo demás.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="145">Resinas</h3><p data-i18n="146">Caries tapadas el mismo día, del color de tu diente. Come sin miedo hoy mismo.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Me duele un diente"><span class="bar"></span><h3 data-i18n="147">Endodoncia</h3><p data-i18n="148">Salvar tu diente y quitar el dolor, sin sacarlo.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Brackets / ortodoncia"><span class="bar"></span><h3 data-i18n="149">Ortodoncia</h3><p data-i18n="150">Brackets con control y plan claro, no un salto al vacío.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Implante"><span class="bar"></span><h3 data-i18n="151">Implantes</h3><p data-i18n="152">Volver a morder con un diente fijo, como el tuyo.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Diseño de sonrisa"><span class="bar"></span><h3 data-i18n="153">Diseño de sonrisa</h3><p data-i18n="154">La sonrisa que quieres, planeada antes de tocar un solo diente.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="155">Coronas y prótesis</h3><p data-i18n="156">Dientes fuertes otra vez, para masticar de todo.</p><span class="more">Agendar</span></a>
-      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="157">Cirugía y extracción</h3><p data-i18n="158">Cuando un diente ya no se puede salvar, sale sin drama y con plan de repuesto.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Limpieza"><span class="bar"></span><h3 data-i18n="142">Limpieza</h3><p data-i18n="143">Encías sanas y aliento fresco. La base de todo lo demás.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="144">Resinas</h3><p data-i18n="145">Caries tapadas el mismo día, del color de tu diente. Come sin miedo hoy mismo.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Me duele un diente"><span class="bar"></span><h3 data-i18n="146">Endodoncia</h3><p data-i18n="147">Salvar tu diente y quitar el dolor, sin sacarlo.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Brackets / ortodoncia"><span class="bar"></span><h3 data-i18n="148">Ortodoncia</h3><p data-i18n="149">Brackets con control y plan claro, no un salto al vacío.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Implante"><span class="bar"></span><h3 data-i18n="150">Implantes</h3><p data-i18n="151">Volver a morder con un diente fijo, como el tuyo.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Diseño de sonrisa"><span class="bar"></span><h3 data-i18n="152">Diseño de sonrisa</h3><p data-i18n="153">La sonrisa que quieres, planeada antes de tocar un solo diente.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="154">Coronas y prótesis</h3><p data-i18n="155">Dientes fuertes otra vez, para masticar de todo.</p><span class="more">Agendar</span></a>
+      <a class="treat" href="#agendar" data-motivo="Otro tratamiento"><span class="bar"></span><h3 data-i18n="156">Cirugía y extracción</h3><p data-i18n="157">Cuando un diente ya no se puede salvar, sale sin drama y con plan de repuesto.</p><span class="more">Agendar</span></a>
     </div>
-    <a data-i18n="159" class="scan-band reveal" href="#nexscan" data-scan>
+    <a data-i18n="158" class="scan-band reveal" href="#nexscan" data-scan>
       <span class="scan-orb" aria-hidden="true"></span>
-      <span><b>¿No sabes cuál necesitas?</b> Haz tu Consulta Digital NexScan y descubre por dónde empezar, en 2 minutos.</span>
+      <span><b>¿No sabes cuál necesitas?</b> Revísate gratis con el NexScan y descubre por dónde empezar, en 2 minutos.</span>
       <span class="scan-invite-go">Empezar</span>
     </a>
   </section>
@@ -1152,55 +1168,56 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   <!-- PRECIO -->
   <section class="block wrap" id="precio">
     <div class="sec-head reveal">
-      <h2 data-i18n="160">Precio claro desde la primera visita.</h2>
-      <p data-i18n="161">Aquí no existe el “depende” ni el “luego vemos”. Sabes cuánto es, qué incluye y cómo lo pagas, antes de decidir.</p>
+      <h2 data-i18n="159">Precio claro desde la primera visita.</h2>
+      <p data-i18n="160">Aquí no existe el “depende” ni el “luego vemos”. Sabes cuánto es, qué incluye y cómo lo pagas, antes de decidir.</p>
     </div>
     <div class="price-grid single reveal">
       <div class="price-card main">
-        <p data-i18n="162" class="price-label">Tu primera inversión es la Consulta Molar</p>
+        <p data-i18n="161" class="price-label">Tu primera inversión es la Consulta Molar</p>
         <p class="price-big">$1,000</p>
         <ul>
-          <li data-i18n="163">Revisión de 50 puntos clínicos y te mostramos todos tus dientes con cámara en pantalla</li>
-          <li data-i18n="164">Tu Ruta Molar con semáforo: qué urge y qué espera</li>
-          <li data-i18n="165">Presupuesto e itinerario por escrito</li>
-          <li data-i18n="166">Si arrancas tu tratamiento ese día, los $1,000 se te abonan</li>
-          <li data-i18n="167">Si no sales con tu Ruta Molar, tu limpieza va por nuestra cuenta</li>
+          <li data-i18n="162">Revisión de 50 puntos clínicos y te mostramos todos tus dientes con cámara en pantalla</li>
+          <li data-i18n="163">Tu Ruta Molar con semáforo: qué urge y qué espera</li>
+          <li data-i18n="164">Presupuesto e itinerario por escrito</li>
+          <li data-i18n="165">Si arrancas tu tratamiento ese día, los $1,000 se te abonan</li>
+          <li data-i18n="166">Si no sales con tu Ruta Molar, tu limpieza va por nuestra cuenta</li>
         </ul>
       </div>
     </div>
 
     <div class="pay-row reveal" id="formas-pago">
       <div class="pay-box">
-        <h3 data-i18n="168">Conoce nuestras formas de pago</h3>
-        <p data-i18n="169">Tenemos excelentes formas de pago para que tu tratamiento no tenga que esperar. Pregúntanos y elige la que mejor te acomode.</p>
+        <h3 data-i18n="167">Conoce nuestras formas de pago</h3>
+        <p data-i18n="168">Tenemos excelentes formas de pago para que tu tratamiento no tenga que esperar. Pregúntanos y elige la que mejor te acomode.</p>
       </div>
       <div class="pay-box">
         <span class="tag">Descuentos</span>
-        <h3 data-i18n="170">Pregunta por los descuentos vigentes</h3>
-        <p data-i18n="171">Tenemos descuentos según tu tratamiento y tu forma de pago. Al agendar tu Ruta te decimos cuáles aplican para ti, sin letra chica.</p>
+        <h3 data-i18n="169">Pregunta por los descuentos vigentes</h3>
+        <p data-i18n="170">Tenemos descuentos según tu tratamiento y tu forma de pago. Al agendar tu Ruta te decimos cuáles aplican para ti, sin letra chica.</p>
       </div>
     </div>
 
     <div class="guarantee reveal">
       <div>
-        <h2 data-i18n="172">Sin sorpresas. Con garantía por escrito.</h2>
-        <p data-i18n="173">Cada tratamiento lleva tu Garantía Molar firmada: qué cubre, por cuánto tiempo y qué sigue si algo no sale como planeamos. No es promesa de palabra, es papel.</p>
-        <p data-i18n="174">Y desde el primer día tienes tu itinerario por escrito: fechas, tratamientos y duración de cada cita. ¿Vienes de Estados Unidos? Podemos atenderte en una semana.</p>
+        <h2 data-i18n="171">Sin sorpresas. Con garantía por escrito.</h2>
+        <p data-i18n="172">Cada tratamiento lleva tu Garantía Molar firmada: qué cubre, por cuánto tiempo y qué sigue si algo no sale como planeamos. No es promesa de palabra, es papel.</p>
+        <p data-i18n="173">Y desde el primer día tienes tu itinerario por escrito: fechas, tratamientos y duración de cada cita. ¿Vienes de Estados Unidos? Podemos atenderte en una semana.</p>
       </div>
-      <div data-i18n="175" class="promise">
+      <div data-i18n="174" class="promise">
         <b>Si no sales con tu Ruta Molar, tu limpieza va por nuestra cuenta.</b>
         <span>Así de seguros estamos de que vas a salir sabiendo qué tienes, qué va primero y cuánto cuesta.</span>
       </div>
-      <p data-i18n="176" class="fine" style="text-align:center;margin-top:18px">Precios de referencia en pesos mexicanos. El costo final se confirma por escrito en tu Ruta Molar antes de iniciar cualquier tratamiento. Financiamiento sujeto a aprobación de la financiera; consulta tasas y condiciones antes de contratar.</p>
+      <p data-i18n="175" class="fine" style="text-align:center;margin-top:18px">Precios de referencia en pesos mexicanos. El costo final se confirma por escrito en tu Ruta Molar antes de iniciar cualquier tratamiento. Financiamiento sujeto a aprobación de la financiera; consulta tasas y condiciones antes de contratar.</p>
     </div>
   </section>
 
   <!-- ASEGURANZAS AMERICANAS -->
   <section class="block wrap" id="aseguranzas">
     <div class="sec-head center reveal">
-      <p data-i18n="177" class="eyebrow">Seguro dental de Estados Unidos</p>
-      <h2 data-i18n="178">Tu seguro americano ya está pagado. Úsalo en Juárez.</h2>
-      <p data-i18n="179">Tenemos convenio con las principales aseguranzas dentales de Estados Unidos. Te atiendes a minutos del puente, con tu Ruta Molar y tu cobertura revisada antes de cruzar.</p>
+      <p data-i18n="176" class="eyebrow">Seguro dental de Estados Unidos</p>
+      <h2 data-i18n="177">Tu seguro americano ya está pagado. Úsalo en Juárez.</h2>
+      <p data-i18n="178">Tenemos convenio con las principales aseguranzas dentales de Estados Unidos. Te atiendes a minutos del puente, con tu Ruta Molar y tu cobertura revisada antes de cruzar.</p>
+      <p data-i18n="179" class="ins-nopay">¿No tienes seguro? <b>Igual te atendemos.</b> Pagas en dólares o en pesos, con precio claro desde tu Ruta Molar.</p>
     </div>
 
     <div class="ins-carousel reveal" id="insCarousel">
@@ -1224,7 +1241,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
         </div>
       </div>
       <div class="carousel-controls center">
-        <div data-i18n-a="aria-label:37" class="carousel-dots" id="insDots" aria-label="Ir a un grupo de aseguranzas"></div>
+        <div data-i18n-a="aria-label:38" class="carousel-dots" id="insDots" aria-label="Ir a un grupo de aseguranzas"></div>
       </div>
       <p data-i18n="180" class="ins-other">¿Tienes otro seguro dental de EE. UU.? <a class="link" id="btn-whatsapp-otro-seguro" data-conversion="true" href="https://wa.me/526563462229?text=Hola%20Molar%20Company%2C%20tengo%20otro%20seguro%20dental%20de%20EE.%20UU.%20y%20me%20gustar%C3%ADa%20verificar%20mi%20cobertura%20antes%20de%20mi%20cita." target="_blank" rel="noopener">Escríbenos por WhatsApp</a> y te ayudamos a verificar tu cobertura antes de tu cita.</p>
     </div>
@@ -1241,8 +1258,8 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
       <form class="ins-form" id="insForm" novalidate>
         <div class="field"><label data-i18n="185" for="iIns">Tu aseguranza</label>
           <select id="iIns"><option>Delta Dental PPO</option><option>AARP Dental</option><option>MetLife Dental</option><option>Cigna Dental</option><option>Guardian</option><option>UnitedHealthcare Dental</option><option>Aetna Dental</option><option>Blue Cross Blue Shield</option><option>United Concordia Dental</option><option>Ameritas</option><option>Principal</option><option>DenteMax Network</option><option>The Standard</option><option>Assurant Employee Benefits</option><option>Moda Health</option><option data-i18n="186">Otra / no sé cuál es</option></select></div>
-        <div class="field"><label data-i18n="187" for="iName">Tu nombre</label><input data-i18n-a="placeholder:38" id="iName" type="text" autocomplete="name" placeholder="Ej. Laura Pérez" /></div>
-        <div class="field"><label data-i18n="188" for="iPhone">Tu WhatsApp</label><input data-i18n-a="placeholder:39" id="iPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ej. 915 000 0000" /></div>
+        <div class="field"><label data-i18n="187" for="iName">Tu nombre</label><input data-i18n-a="placeholder:39" id="iName" type="text" autocomplete="name" placeholder="Ej. Laura Pérez" /></div>
+        <div class="field"><label data-i18n="188" for="iPhone">Tu WhatsApp</label><input data-i18n-a="placeholder:40" id="iPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ej. 915 000 0000" /></div>
         <label class="sc-check"><input type="checkbox" id="iOk"> <span data-en="I agree that Molar Company may use my data and insurance details to check my coverage and reply on WhatsApp. <a class=&quot;link&quot; href=&quot;/privacy-notice&quot; data-aviso>Privacy notice</a>.">Acepto que Molar Company use mis datos y los de mi aseguranza para revisar mi cobertura y responderme por WhatsApp. <a data-i18n="189" class="link" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a>.</span></label>
         <label class="sc-check"><input type="checkbox" id="iPromo"> <span data-en="I want to receive promotions and reminders from Molar Company on WhatsApp (optional).">Quiero recibir promociones y recordatorios de Molar Company por WhatsApp (opcional).</span></label>
         <p class="form-err" id="insErr" aria-live="polite"></p>
@@ -1253,57 +1270,71 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   </section>
 
   <!-- EQUIPO -->
+  <!-- NEXSMILE CONNECT — itinerario antes de cruzar -->
+  <section class="block wrap deco-x deco-l" id="connect">
+    <div class="sec-head center reveal">
+      <p data-i18n="192" class="eyebrow">NexSmile Connect · ¿Vienes de Estados Unidos?</p>
+      <h2 data-i18n="193">Tu itinerario dental, listo antes de cruzar.</h2>
+      <p data-i18n="194">En una videollamada gratis conocemos lo que necesitas, y cuando llegas ya te esperan los especialistas, el laboratorio y todo el equipo.</p>
+    </div>
+    <div class="cx-grid reveal"><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>¿Cuántas vueltas voy a dar?</b><p data-i18n="195">Te damos tu plan de citas antes de venir.</p></div><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><b>¿Me atienden ese día?</b><p data-i18n="196">Llegas directo a tu tratamiento, todo listo.</p></div><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><b>¿Es seguro llegar?</b><p data-i18n="197">Te guiamos paso a paso hasta la puerta.</p></div><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><b>¿Mi seguro cubre?</b><p data-i18n="198">Revisamos tu póliza antes de tu visita.</p></div><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M16.5 7.5C16 6 14.3 5 12 5c-2.6 0-4.5 1.3-4.5 3.3 0 4.6 9.5 2.6 9.5 7.2 0 2-2 3.5-5 3.5-2.4 0-4.2-1-4.8-2.6"/></svg></span><b>¿Y si no tengo seguro?</b><p data-i18n="199">Igual te atendemos: pagas en dólares, con precio claro.</p></div><div class="cx-card"><span class="cx-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15a9 9 0 0 1 18 0z"/><path d="M3 15h18M8 11c.5-1 1.5-1.5 2.5-1.5M13 10.5c1 0 2 .5 2.5 1.5"/></svg></span><b>¿Y los tacos?</b><p data-i18n="200">También te decimos dónde están los buenos.</p></div></div>
+    <div class="cx-cta reveal">
+      <a data-i18n="201" class="btn btn-magenta" id="btn-whatsapp-connect" data-conversion="true" href="https://wa.me/526563462229" target="_blank" rel="noopener">Arma mi itinerario</a>
+      <p data-i18n="202" class="fine">NexSmile Connect es una entrevista para planear tu visita, no una consulta ni un diagnóstico.</p>
+    </div>
+  </section>
+
   <section class="block wrap" id="equipo">
     <div class="team-head reveal">
       <div>
-        <p data-i18n="192" class="eyebrow" style="text-align:left">Conoce al equipo</p>
-        <h2 data-i18n="193">Estos somos nosotros.<br><span class="hl">En persona sonreímos todavía más.</span></h2>
+        <p data-i18n="203" class="eyebrow" style="text-align:left">Conoce al equipo</p>
+        <h2 data-i18n="204">Estos somos nosotros.<br><span class="hl">En persona sonreímos todavía más.</span></h2>
       </div>
-      <p data-i18n="194">Cirujanos dentistas egresados de la UNAM y un equipo entrenado en el Método NexSmile. En Molar Company todos trabajamos igual, y cuando tu Ruta lo pide, entra nuestra red de especialistas Molar Company.</p>
+      <p data-i18n="205">Cirujanos dentistas egresados de la UNAM y un equipo entrenado en el Método NexSmile. En Molar Company todos trabajamos igual, y cuando tu Ruta lo pide, entra nuestra red de especialistas Molar Company.</p>
     </div>
     <div class="tgrid reveal">
-      <figure class="tcard"><img data-i18n-a="alt:40" src="img/9984fec48a.jpg" alt="Dr. Jorge López Juárez, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dr. Jorge López Juárez</b><p data-i18n="195" class="tc-role">Director y fundador · Cirujano dentista UNAM</p><p data-i18n="196" class="tc-ced">Cédula profesional 6479048</p><p data-i18n="197" class="tc-desc">Siempre busca tener al mejor equipo y el mejor material, y le encanta platicar con sus pacientes. Trabaja igual que todos en Molar: primero entiende tu boca, resuelve lo que urge y nunca te vende lo que no necesitas.</p></figcaption></figure>
-      <figure class="tcard"><img data-i18n-a="alt:41" src="img/d872010d4f.jpg" alt="Dra. Magaly Franco, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dra. Magaly Franco</b><p data-i18n="198" class="tc-role">Gerente general y fundadora · Cirujana dentista UNAM</p><p data-i18n="199" class="tc-ced">Cédula profesional 6267669</p><p data-i18n="200" class="tc-desc">Dirige la orquesta y cuida cada detalle de tu recorrido. Entrena al equipo para que tu experiencia, y la de cada colaborador, sea inolvidable.</p></figcaption></figure>
-      <figure class="tcard"><img data-i18n-a="alt:42" src="img/0a06960439.jpg" alt="Dr. Mauricio Carrillo, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dr. Mauricio Carrillo</b><p data-i18n="201" class="tc-role">Líder Molar · Molar 2</p><p data-i18n="202" class="tc-desc">Experto en diagnóstico, estética dental y ATM. Antes de mejorar tu sonrisa analiza tu mordida para que tu inversión valga la pena, y si no hace falta gastar, no te lo vende. Su lema: «Si no muerdes bien, nada funciona».</p></figcaption></figure>
-      <figure class="tcard"><img data-i18n-a="alt:43" src="img/066218f57f.jpg" alt="Dra. Frida Alvarado, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dra. Frida Alvarado</b><p data-i18n="203" class="tc-role">Líder de Molar 1 · Zaragoza</p><p data-i18n="204" class="tc-ced">Cirujana dentista UACJ · Cédula profesional 13697469</p><p data-i18n="205" class="tc-desc">Buenísima para diagnosticar y resolver en el momento: no deja que te vayas con dolor. Es muy derecha: si algo no te conviene, no te lo vende, y siempre busca el tratamiento que mejor te funcione a largo plazo.</p></figcaption></figure>
-      <figure class="tcard"><img data-i18n-a="alt:44" src="img/3a35ae7116.jpg" alt="Lesly, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Lesly</b><p data-i18n="206" class="tc-role">Anfitriona Molar</p><p data-i18n="207" class="tc-desc">La torre de control de Molar. Cuida que cada proceso se cumpla y que el servicio sea igual en cualquier clínica, y mantiene al equipo unido para que todo fluya día a día.</p></figcaption></figure>
-      <figure class="tcard"><img data-i18n-a="alt:45" src="img/ac43fb67a3.jpg" alt="Diana, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Diana</b><p data-i18n="208" class="tc-role">Anfitriona Molar</p><p data-i18n="209" class="tc-desc">Estructurada y con una memoria que no falla. Acomoda la agenda para que todo fluya sin contratiempos y corretea a los laboratorios para que tu tratamiento no se atrase.</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:41" src="img/9984fec48a.jpg" alt="Dr. Jorge López Juárez, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dr. Jorge López Juárez</b><p data-i18n="206" class="tc-role">Director y fundador · Cirujano dentista UNAM</p><p data-i18n="207" class="tc-ced">Cédula profesional 6479048</p><p data-i18n="208" class="tc-desc">Siempre busca tener al mejor equipo y el mejor material, y le encanta platicar con sus pacientes. Trabaja igual que todos en Molar: primero entiende tu boca, resuelve lo que urge y nunca te vende lo que no necesitas.</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:42" src="img/d872010d4f.jpg" alt="Dra. Magaly Franco, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dra. Magaly Franco</b><p data-i18n="209" class="tc-role">Gerente general y fundadora · Cirujana dentista UNAM</p><p data-i18n="210" class="tc-ced">Cédula profesional 6267669</p><p data-i18n="211" class="tc-desc">Dirige la orquesta y cuida cada detalle de tu recorrido. Entrena al equipo para que tu experiencia, y la de cada colaborador, sea inolvidable.</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:43" src="img/0a06960439.jpg" alt="Dr. Mauricio Carrillo, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dr. Mauricio Carrillo</b><p data-i18n="212" class="tc-role">Líder Molar · Molar 2</p><p data-i18n="213" class="tc-desc">Experto en diagnóstico, estética dental y ATM. Antes de mejorar tu sonrisa analiza tu mordida para que tu inversión valga la pena, y si no hace falta gastar, no te lo vende. Su lema: «Si no muerdes bien, nada funciona».</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:44" src="img/066218f57f.jpg" alt="Dra. Frida Alvarado, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Dra. Frida Alvarado</b><p data-i18n="214" class="tc-role">Líder de Molar 1 · Zaragoza</p><p data-i18n="215" class="tc-ced">Cirujana dentista UACJ · Cédula profesional 13697469</p><p data-i18n="216" class="tc-desc">Buenísima para diagnosticar y resolver en el momento: no deja que te vayas con dolor. Es muy derecha: si algo no te conviene, no te lo vende, y siempre busca el tratamiento que mejor te funcione a largo plazo.</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:45" src="img/3a35ae7116.jpg" alt="Lesly, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Lesly</b><p data-i18n="217" class="tc-role">Anfitriona Molar</p><p data-i18n="218" class="tc-desc">La torre de control de Molar. Cuida que cada proceso se cumpla y que el servicio sea igual en cualquier clínica, y mantiene al equipo unido para que todo fluya día a día.</p></figcaption></figure>
+      <figure class="tcard"><img data-i18n-a="alt:46" src="img/ac43fb67a3.jpg" alt="Diana, equipo Molar Company" loading="lazy" decoding="async"><figcaption><b>Diana</b><p data-i18n="219" class="tc-role">Anfitriona Molar</p><p data-i18n="220" class="tc-desc">Estructurada y con una memoria que no falla. Acomoda la agenda para que todo fluya sin contratiempos y corretea a los laboratorios para que tu tratamiento no se atrase.</p></figcaption></figure>
     </div>
-    <div class="lightbox" id="lightbox" hidden><button data-i18n-a="aria-label:46" type="button" class="lb-close" aria-label="Cerrar">×</button><img id="lbImg" alt=""></div>
-    <div class="hero-ctas reveal" style="justify-content:flex-start"><a data-i18n="210" class="btn btn-magenta" id="btn-agendar-equipo" data-conversion="true" href="#agendar">Quiero que me atiendan ellos</a><a data-i18n="211" class="btn btn-ghost" id="btn-nexscan-equipo" data-conversion="true" href="#nexscan" data-scan>Antes, conoce tu boca gratis</a></div>
+    <div class="lightbox" id="lightbox" hidden><button data-i18n-a="aria-label:47" type="button" class="lb-close" aria-label="Cerrar">×</button><img id="lbImg" alt=""></div>
+    <div class="hero-ctas reveal" style="justify-content:flex-start"><a data-i18n="221" class="btn btn-magenta" id="btn-agendar-equipo" data-conversion="true" href="#agendar">Quiero que me atiendan ellos</a><a data-i18n="222" class="btn btn-ghost" id="btn-nexscan-equipo" data-conversion="true" href="#nexscan" data-scan>Antes, revísate gratis</a></div>
   </section>
 
   <!-- SUCURSALES -->
   <section class="block wrap" id="sucursales">
     <div class="sec-head reveal">
-      <h2 data-i18n="212">Dos clínicas en Ciudad Juárez.</h2>
-      <p data-i18n="213">Elige la que te quede cerca. En las dos trabajamos igual: mismo horario, mismo método, misma garantía.</p>
+      <h2 data-i18n="223">Dos clínicas en Ciudad Juárez.</h2>
+      <p data-i18n="224">Elige la que te quede cerca. En las dos trabajamos igual: mismo horario, mismo método, misma garantía.</p>
     </div>
     <div class="clinics reveal">
       <div class="clinic">
-        <img data-i18n-a="alt:47" class="clinic-img" src="img/764182c3ba.jpg" alt="Fachada de Molar Company en Molar 1, Zaragoza" loading="lazy" decoding="async"><div class="clinic-head"><h3>Molar 1 · Zaragoza</h3><p>C. Oaxaca 1050, Col. Morelos 3, 32573 Juárez, Chih.</p></div>
+        <img data-i18n-a="alt:48" class="clinic-img" src="img/764182c3ba.jpg" alt="Fachada de Molar Company en Molar 1, Zaragoza" loading="lazy" decoding="async"><div class="clinic-head"><h3>Molar 1 · Zaragoza</h3><p>C. Oaxaca 1050, Col. Morelos 3, 32573 Juárez, Chih.</p></div>
         <div class="clinic-body">
-          <div data-i18n="214" class="row"><span>Teléfono</span><b><a href="tel:+526561150715" id="btn-tel-molar1" data-conversion="true">656 115 0715</a></b></div>
-          <div data-i18n="215" class="row"><span>Lunes a viernes</span><b>9:00 – 18:00</b></div>
-          <div data-i18n="216" class="row"><span>Sábado</span><b>9:00 – 15:00</b></div>
-          <div data-i18n="217" class="row"><span>Última cita</span><b>1 hora antes del cierre</b></div>
-          <div data-i18n="218" class="row"><span>En Google</span><b>4.9 ★ · 180 opiniones</b></div>
+          <div data-i18n="225" class="row"><span>Teléfono</span><b><a href="tel:+526561150715" id="btn-tel-molar1" data-conversion="true">656 115 0715</a></b></div>
+          <div data-i18n="226" class="row"><span>Lunes a viernes</span><b>9:00 – 18:00</b></div>
+          <div data-i18n="227" class="row"><span>Sábado</span><b>9:00 – 15:00</b></div>
+          <div data-i18n="228" class="row"><span>Última cita</span><b>1 hora antes del cierre</b></div>
+          <div data-i18n="229" class="row"><span>En Google</span><b>4.9 ★ · 180 opiniones</b></div>
         </div>
         <div class="clinic-actions">
-          <a data-i18n="219" class="btn btn-magenta btn-sm" href="https://share.google/OoAXWRZsD5gOaVP1G" target="_blank" rel="noopener">Cómo llegar ↗</a>
+          <a data-i18n="230" class="btn btn-magenta btn-sm" href="https://share.google/OoAXWRZsD5gOaVP1G" target="_blank" rel="noopener">Cómo llegar ↗</a>
         </div>
       </div>
       <div class="clinic">
-        <img data-i18n-a="alt:48" class="clinic-img" src="img/c97f23b460.jpg" alt="Fachada de Molar Company Clínica Dental de noche" loading="lazy" decoding="async"><div class="clinic-head"><h3>Molar 2 · López Mateos</h3><p>Av. Adolfo López Mateos 1281, Aurora, 32380 Juárez, Chih.</p></div>
+        <img data-i18n-a="alt:49" class="clinic-img" src="img/c97f23b460.jpg" alt="Fachada de Molar Company Clínica Dental de noche" loading="lazy" decoding="async"><div class="clinic-head"><h3>Molar 2 · López Mateos</h3><p>Av. Adolfo López Mateos 1281, Aurora, 32380 Juárez, Chih.</p></div>
         <div class="clinic-body">
-          <div data-i18n="220" class="row"><span>Teléfono</span><b><a href="tel:+526563462229" id="btn-tel-molar2" data-conversion="true">656 346 2229</a></b></div>
-          <div data-i18n="221" class="row"><span>Lunes a viernes</span><b>9:00 – 18:00</b></div>
-          <div data-i18n="222" class="row"><span>Sábado</span><b>9:00 – 15:00</b></div>
-          <div data-i18n="223" class="row"><span>Última cita</span><b>1 hora antes del cierre</b></div>
-          <div data-i18n="224" class="row"><span>En Google</span><b>4.9 ★ · 157 opiniones</b></div>
+          <div data-i18n="231" class="row"><span>Teléfono</span><b><a href="tel:+526563462229" id="btn-tel-molar2" data-conversion="true">656 346 2229</a></b></div>
+          <div data-i18n="232" class="row"><span>Lunes a viernes</span><b>9:00 – 18:00</b></div>
+          <div data-i18n="233" class="row"><span>Sábado</span><b>9:00 – 15:00</b></div>
+          <div data-i18n="234" class="row"><span>Última cita</span><b>1 hora antes del cierre</b></div>
+          <div data-i18n="235" class="row"><span>En Google</span><b>4.9 ★ · 157 opiniones</b></div>
         </div>
         <div class="clinic-actions">
-          <a data-i18n="225" class="btn btn-magenta btn-sm" href="https://share.google/FEZ5PR2SKBQiPf7Rd" target="_blank" rel="noopener">Cómo llegar ↗</a>
+          <a data-i18n="236" class="btn btn-magenta btn-sm" href="https://share.google/FEZ5PR2SKBQiPf7Rd" target="_blank" rel="noopener">Cómo llegar ↗</a>
         </div>
       </div>
     </div>
@@ -1312,17 +1343,17 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
   <!-- FAQ -->
   <section class="block wrap" id="dudas">
     <div class="sec-head center reveal">
-      <h2 data-i18n="226">Las dudas de siempre, sin rodeos.</h2>
+      <h2 data-i18n="237">Las dudas de siempre, sin rodeos.</h2>
     </div>
     <div class="faq reveal">
-      <details><summary data-i18n="227">¿Cuánto cuesta la primera visita?</summary><p data-i18n="228">La Consulta Molar cuesta $1,000 e incluye la revisión de 50 puntos con cámara en pantalla, tu Ruta Molar en semáforo y el presupuesto por escrito. Si arrancas tu tratamiento ese mismo día, esos $1,000 se te abonan al total.</p></details>
-      <details><summary data-i18n="229">¿Y si solo quiero un tratamiento específico?</summary><p data-i18n="230">Te lo hacemos, pero primero pasas por la Ruta Molar. Muchas veces el “solo una resina” esconde algo en rojo que conviene ver antes. Tú decides con el mapa completo en la mano.</p></details>
-      <details><summary data-i18n="231">¿Puedo pagar sin tarjeta de crédito?</summary><p data-i18n="232">Sí. Pagas de 6 a 12 quincenas sin tarjeta de crédito. Tu monto por quincena queda por escrito en tu Ruta, antes de empezar.</p></details>
-      <details><summary data-i18n="233">¿Cuánto dura todo mi tratamiento?</summary><p data-i18n="234">Depende de tu plan, pero lo sabes desde el primer día: te entregamos tu itinerario con las fechas, los tratamientos y la duración de cada cita. Trabajamos rápido y en orden, sin tratamientos que se alargan por meses. Si vienes de Estados Unidos, podemos atenderte en una semana.</p></details>
-      <details><summary data-i18n="235">¿Qué formas de pago y descuentos tienen?</summary><p data-i18n="236">Aceptamos de 6 a 12 quincenas sin tarjeta de crédito, tarjeta de crédito o débito, efectivo y transferencia. Además tenemos descuentos según tu tratamiento y tu forma de pago: al agendar te decimos cuáles aplican para ti.</p></details>
-      <details><summary data-i18n="237">¿Qué garantía tengo?</summary><p data-i18n="238">La Garantía Molar, por escrito: qué cubre tu tratamiento, por cuánto tiempo y qué hacemos si algo no sale como planeamos. Te la entregamos firmada.</p></details>
-      <details><summary data-i18n="239">¿Aceptan mi seguro dental americano?</summary><p data-i18n="240">Sí. Tenemos convenio con las principales aseguranzas dentales de Estados Unidos. Antes de tu cita revisamos tu póliza y te decimos qué cubre y cuánto pagarías tú. La cobertura depende de cada plan.</p></details>
-      <details><summary data-i18n="241">¿Atienden pacientes de El Paso?</summary><p data-i18n="242">Sí, estamos en Ciudad Juárez, a minutos del cruce. Y no solo de El Paso: también nos visitan pacientes de Denver, Albuquerque, Odessa, Dallas, Chicago, Santa Ana, California y de cualquier parte de Estados Unidos. Agenda por WhatsApp, pasa por tu Ruta Molar y en esa misma visita sales con plan, precio y fechas.</p></details>
+      <details><summary data-i18n="238">¿Cuánto cuesta la primera visita?</summary><p data-i18n="239">La Consulta Molar cuesta $1,000 e incluye la revisión de 50 puntos con cámara en pantalla, tu Ruta Molar en semáforo y el presupuesto por escrito. Si arrancas tu tratamiento ese mismo día, esos $1,000 se te abonan al total.</p></details>
+      <details><summary data-i18n="240">¿Y si solo quiero un tratamiento específico?</summary><p data-i18n="241">Te lo hacemos, pero primero pasas por la Ruta Molar. Muchas veces el “solo una resina” esconde algo en rojo que conviene ver antes. Tú decides con el mapa completo en la mano.</p></details>
+      <details><summary data-i18n="242">¿Puedo pagar sin tarjeta de crédito?</summary><p data-i18n="243">Sí. Pagas de 6 a 12 quincenas sin tarjeta de crédito. Tu monto por quincena queda por escrito en tu Ruta, antes de empezar.</p></details>
+      <details><summary data-i18n="244">¿Cuánto dura todo mi tratamiento?</summary><p data-i18n="245">Depende de tu plan, pero lo sabes desde el primer día: te entregamos tu itinerario con las fechas, los tratamientos y la duración de cada cita. Trabajamos rápido y en orden, sin tratamientos que se alargan por meses. Si vienes de Estados Unidos, podemos atenderte en una semana.</p></details>
+      <details><summary data-i18n="246">¿Qué formas de pago y descuentos tienen?</summary><p data-i18n="247">Aceptamos de 6 a 12 quincenas sin tarjeta de crédito, tarjeta de crédito o débito, efectivo y transferencia. Además tenemos descuentos según tu tratamiento y tu forma de pago: al agendar te decimos cuáles aplican para ti.</p></details>
+      <details><summary data-i18n="248">¿Qué garantía tengo?</summary><p data-i18n="249">La Garantía Molar, por escrito: qué cubre tu tratamiento, por cuánto tiempo y qué hacemos si algo no sale como planeamos. Te la entregamos firmada.</p></details>
+      <details><summary data-i18n="250">¿Aceptan mi seguro dental americano?</summary><p data-i18n="251">Sí. Tenemos convenio con las principales aseguranzas dentales de Estados Unidos. Antes de tu cita revisamos tu póliza y te decimos qué cubre y cuánto pagarías tú. La cobertura depende de cada plan.</p></details>
+      <details><summary data-i18n="252">¿Atienden pacientes de El Paso?</summary><p data-i18n="253">Sí, estamos en Ciudad Juárez, a minutos del cruce. Y no solo de El Paso: también nos visitan pacientes de Denver, Albuquerque, Odessa, Dallas, Chicago, Santa Ana, California y de cualquier parte de Estados Unidos. Agenda por WhatsApp, pasa por tu Ruta Molar y en esa misma visita sales con plan, precio y fechas.</p></details>
     </div>
   </section>
 
@@ -1331,34 +1362,34 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
     <div class="book reveal">
       <div class="book-head">
         <div class="sec-head">
-          <h2 data-i18n="243">Agenda tu Ruta Molar.</h2>
-          <p data-i18n="244">Tu lugar se aparta por WhatsApp. Llena tus datos, mándanos el mensaje con un toque y te confirmamos horario.</p>
-          <p data-i18n="245" class="welcome-sign">“Te esperamos.”<span>Dr. Jorge López Juárez</span></p>
+          <h2 data-i18n="254">Agenda tu Ruta Molar.</h2>
+          <p data-i18n="255">Tu lugar se aparta por WhatsApp. Llena tus datos, mándanos el mensaje con un toque y te confirmamos horario.</p>
+          <p data-i18n="256" class="welcome-sign">“Te esperamos.”<span>Dr. Jorge López Juárez</span></p>
         </div>
-        <img data-i18n-a="alt:49" class="book-img" src="img/dc67ffbb47.jpg" alt="El Dr. Jorge López Juárez dando la bienvenida en el consultorio de Molar Company" loading="lazy" decoding="async">
+        <img data-i18n-a="alt:50" class="book-img" src="img/dc67ffbb47.jpg" alt="El Dr. Jorge López Juárez dando la bienvenida en el consultorio de Molar Company" loading="lazy" decoding="async">
       </div>
       <div class="book-grid">
         <form id="bookForm" novalidate>
-          <div class="field"><label data-i18n="246" for="fName">Tu nombre</label><input data-i18n-a="placeholder:50" id="fName" type="text" placeholder="Ej. María González" autocomplete="name" /></div>
-          <div class="field"><label data-i18n="247" for="fPhone">Tu WhatsApp</label><input data-i18n-a="placeholder:51" id="fPhone" type="tel" inputmode="tel" placeholder="Ej. 656 000 0000" autocomplete="tel" /></div>
-          <div class="field"><label data-i18n="248" for="fClinic">Sucursal</label>
-            <select id="fClinic"><option>Molar 1 · Zaragoza</option><option>Molar 2 · López Mateos</option><option data-i18n="249">La que me quede más cerca</option></select></div>
-          <div class="field"><label data-i18n="250" for="fReason">¿Qué te trae?</label>
-            <select id="fReason"><option data-i18n="251">Quiero mi Ruta Molar (no sé qué necesito)</option><option data-i18n="252">Me duele un diente</option><option data-i18n="253">Limpieza</option><option data-i18n="254">Brackets / ortodoncia</option><option data-i18n="255">Implante</option><option data-i18n="256">Diseño de sonrisa</option><option data-i18n="257">Verificar mi seguro dental americano</option><option data-i18n="258">Otro tratamiento</option></select></div>
-          <div class="field"><label data-i18n="259" for="fWhen">¿Cuándo te queda bien?</label>
-            <select id="fWhen"><option data-i18n="260">Lo antes posible</option><option data-i18n="261">Entre semana por la mañana</option><option data-i18n="262">Entre semana por la tarde</option><option data-i18n="263">El sábado</option></select></div>
-          <label class="sc-check"><input type="checkbox" id="fOk"> <span data-en="I agree that Molar Company may use my data and my reason for visit to schedule my appointment and reply on WhatsApp. <a class=&quot;link&quot; href=&quot;/privacy-notice&quot; data-aviso>Privacy notice</a>.">Acepto que Molar Company use mis datos y el motivo de mi consulta para agendar mi cita y responderme por WhatsApp. <a data-i18n="264" class="link" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a>.</span></label>
+          <div class="field"><label data-i18n="257" for="fName">Tu nombre</label><input data-i18n-a="placeholder:51" id="fName" type="text" placeholder="Ej. María González" autocomplete="name" /></div>
+          <div class="field"><label data-i18n="258" for="fPhone">Tu WhatsApp</label><input data-i18n-a="placeholder:52" id="fPhone" type="tel" inputmode="tel" placeholder="Ej. 656 000 0000" autocomplete="tel" /></div>
+          <div class="field"><label data-i18n="259" for="fClinic">Sucursal</label>
+            <select id="fClinic"><option>Molar 1 · Zaragoza</option><option>Molar 2 · López Mateos</option><option data-i18n="260">La que me quede más cerca</option></select></div>
+          <div class="field"><label data-i18n="261" for="fReason">¿Qué te trae?</label>
+            <select id="fReason"><option data-i18n="262">Quiero mi Ruta Molar (no sé qué necesito)</option><option data-i18n="263">Me duele un diente</option><option data-i18n="264">Limpieza</option><option data-i18n="265">Brackets / ortodoncia</option><option data-i18n="266">Implante</option><option data-i18n="267">Diseño de sonrisa</option><option data-i18n="268">Verificar mi seguro dental americano</option><option data-i18n="269">Otro tratamiento</option></select></div>
+          <div class="field"><label data-i18n="270" for="fWhen">¿Cuándo te queda bien?</label>
+            <select id="fWhen"><option data-i18n="271">Lo antes posible</option><option data-i18n="272">Entre semana por la mañana</option><option data-i18n="273">Entre semana por la tarde</option><option data-i18n="274">El sábado</option></select></div>
+          <label class="sc-check"><input type="checkbox" id="fOk"> <span data-en="I agree that Molar Company may use my data and my reason for visit to schedule my appointment and reply on WhatsApp. <a class=&quot;link&quot; href=&quot;/privacy-notice&quot; data-aviso>Privacy notice</a>.">Acepto que Molar Company use mis datos y el motivo de mi consulta para agendar mi cita y responderme por WhatsApp. <a data-i18n="275" class="link" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a>.</span></label>
           <p class="form-err" id="bookErr" aria-live="polite"></p>
         </form>
         <div>
-          <p data-i18n="265" class="msg-label">Tu mensaje, listo para enviar</p>
+          <p data-i18n="276" class="msg-label">Tu mensaje, listo para enviar</p>
           <div class="msg-preview" id="msgPreview"></div>
           <div class="msg-actions">
-            <a data-i18n="266" class="btn btn-magenta" id="btn-whatsapp-formulario-final" data-conversion="true" href="https://wa.me/526563462229" target="_blank" rel="noopener">Enviar por WhatsApp</a>
-            <button data-i18n="267" type="button" class="btn btn-ghost" id="btn-copiar-mensaje" data-conversion="true">Copiar mensaje</button>
+            <a data-i18n="277" class="btn btn-magenta" id="btn-whatsapp-formulario-final" data-conversion="true" href="https://wa.me/526563462229" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <button data-i18n="278" type="button" class="btn btn-ghost" id="btn-copiar-mensaje" data-conversion="true">Copiar mensaje</button>
           </div>
           <p class="copied" id="copiedNote" aria-live="polite"></p>
-          <p data-i18n="268" class="fine">Horario de atención: lunes a viernes 9:00–18:00 y sábado 9:00–15:00; última cita 1 hora antes del cierre. También puedes llamarnos: Molar 1 <a class="link" href="tel:+526561150715" id="btn-tel-molar1-agendar" data-conversion="true">656 115 0715</a> · Molar 2 <a class="link" href="tel:+526563462229" id="btn-tel-molar2-agendar" data-conversion="true">656 346 2229</a>.</p>
+          <p data-i18n="279" class="fine">Horario de atención: lunes a viernes 9:00–18:00 y sábado 9:00–15:00; última cita 1 hora antes del cierre. También puedes llamarnos: Molar 1 <a class="link" href="tel:+526561150715" id="btn-tel-molar1-agendar" data-conversion="true">656 115 0715</a> · Molar 2 <a class="link" href="tel:+526563462229" id="btn-tel-molar2-agendar" data-conversion="true">656 346 2229</a>.</p>
         </div>
       </div>
     </div>
@@ -1367,40 +1398,40 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:10
 
 <footer>
   <div class="wrap foot-in">
-    <div><img data-i18n-a="alt:52" src="img/0d84cb41ef.png" alt="Sonríe chingón, sin llorar en el sillón" style="height:40px;width:auto;margin-bottom:10px" loading="lazy"><br><b>Molar Company</b> · Molar Company Dental Group, S. de R.L. de C.V.</div>
-    <div data-i18n="269">Ciudad Juárez, Chihuahua<br>Molar 1 Zaragoza · <a href="tel:+526561150715" id="btn-tel-molar1-pie" data-conversion="true">656 115 0715</a><br>Molar 2 López Mateos · <a href="tel:+526563462229" id="btn-tel-molar2-pie" data-conversion="true">656 346 2229</a></div>
+    <div><img data-i18n-a="alt:53" src="img/0d84cb41ef.png" alt="Sonríe chingón, sin llorar en el sillón" style="height:40px;width:auto;margin-bottom:10px" loading="lazy"><br><b>Molar Company</b> · Molar Company Dental Group, S. de R.L. de C.V.</div>
+    <div data-i18n="280">Ciudad Juárez, Chihuahua<br>Molar 1 Zaragoza · <a href="tel:+526561150715" id="btn-tel-molar1-pie" data-conversion="true">656 115 0715</a><br>Molar 2 López Mateos · <a href="tel:+526563462229" id="btn-tel-molar2-pie" data-conversion="true">656 346 2229</a></div>
   </div>
   <div class="wrap foot-legal">
-    <nav data-i18n-a="aria-label:53" class="foot-links" aria-label="Avisos legales"><a data-i18n="270" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a><a data-i18n="271" href="/privacy-notice" hreflang="en">Privacy notice</a><a data-i18n="272" href="/cookies">Política de cookies</a><a data-i18n="273" href="/terminos">Términos y aviso legal</a><button data-i18n="274" type="button" id="ckPrefs">Preferencias de cookies</button></nav>
-    <p data-i18n="275">Dr. Jorge López Juárez, cirujano dentista, Universidad Nacional Autónoma de México, cédula profesional 6479048. Dra. Magaly Franco Bustamante, cirujana dentista, Universidad Nacional Autónoma de México, cédula profesional 6267669. Dra. Frida Alvarado, cirujana dentista, Universidad Autónoma de Ciudad Juárez, cédula profesional 13697469.</p>
-    <p data-i18n="276">Si tienes dolor intenso, inflamación de la cara o fiebre, llámanos o acude a urgencias.</p>
-    <p data-i18n="277">© 2026 Molar Company Dental Group, S. de R.L. de C.V. Molar Company®, NexSmile® y Sonríe chingón® son marcas registradas.</p>
+    <nav data-i18n-a="aria-label:54" class="foot-links" aria-label="Avisos legales"><a data-i18n="281" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a><a data-i18n="282" href="/privacy-notice" hreflang="en">Privacy notice</a><a data-i18n="283" href="/cookies">Política de cookies</a><a data-i18n="284" href="/terminos">Términos y aviso legal</a><button data-i18n="285" type="button" id="ckPrefs">Preferencias de cookies</button></nav>
+    <p data-i18n="286">Dr. Jorge López Juárez, cirujano dentista, Universidad Nacional Autónoma de México, cédula profesional 6479048. Dra. Magaly Franco Bustamante, cirujana dentista, Universidad Nacional Autónoma de México, cédula profesional 6267669. Dra. Frida Alvarado, cirujana dentista, Universidad Autónoma de Ciudad Juárez, cédula profesional 13697469.</p>
+    <p data-i18n="287">Si tienes dolor intenso, inflamación de la cara o fiebre, llámanos o acude a urgencias.</p>
+    <p data-i18n="288">© 2026 Molar Company Dental Group, S. de R.L. de C.V. Molar Company®, NexSmile® y Sonríe chingón® son marcas registradas.</p>
   </div>
 </footer>
 
-<div data-i18n-a="aria-label:54" class="ck" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
-  <p data-i18n="278" class="ck-text">Usamos cookies necesarias para que el sitio funcione y, si aceptas, cookies de medición y publicidad de Google y Meta para saber qué anuncios te trajeron. Nunca les enviamos tus datos de salud.</p>
+<div data-i18n-a="aria-label:55" class="ck" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+  <p data-i18n="289" class="ck-text">Usamos cookies necesarias para que el sitio funcione y, si aceptas, cookies de medición y publicidad de Google y Meta para saber qué anuncios te trajeron. Nunca les enviamos tus datos de salud.</p>
   <div class="ck-opts" id="ckOpts" hidden>
     <label class="sc-check"><input type="checkbox" checked disabled> <span data-en="Necessary (always on)">Necesarias (siempre activas)</span></label>
     <label class="sc-check"><input type="checkbox" id="ckMed"> <span data-en="Measurement (Google Analytics)">Medición (Google Analytics)</span></label>
     <label class="sc-check"><input type="checkbox" id="ckAds"> <span data-en="Advertising (Google Ads and Meta)">Publicidad (Google Ads y Meta)</span></label>
   </div>
   <div class="ck-btns">
-    <button data-i18n="279" type="button" class="btn btn-magenta" id="ckAll">Aceptar todas</button>
-    <button data-i18n="280" type="button" class="btn btn-ghost" id="ckNec">Solo necesarias</button>
+    <button data-i18n="290" type="button" class="btn btn-magenta" id="ckAll">Aceptar todas</button>
+    <button data-i18n="291" type="button" class="btn btn-ghost" id="ckNec">Solo necesarias</button>
   </div>
-  <p class="ck-links"><button data-i18n="281" type="button" id="ckCfg">Configurar</button> · <a data-i18n="282" href="/cookies" target="_blank" rel="noopener">Política de cookies</a> · <a data-i18n="283" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a></p>
+  <p class="ck-links"><button data-i18n="292" type="button" id="ckCfg">Configurar</button> · <a data-i18n="293" href="/cookies" target="_blank" rel="noopener">Política de cookies</a> · <a data-i18n="294" href="/aviso-de-privacidad" data-aviso>Aviso de privacidad</a></p>
 </div>
 
 <div class="sticky-cta" id="stickyCta">
-  <a data-i18n="284" class="btn btn-lime" id="btn-nexscan-barra" data-conversion="true" href="#nexscan" data-scan>Consulta digital</a>
-  <a data-i18n="285" class="btn btn-magenta" id="btn-agendar-barra" data-conversion="true" href="#agendar">Agendar mi Ruta</a>
+  <a data-i18n="295" class="btn btn-lime" id="btn-nexscan-barra" data-conversion="true" href="#nexscan" data-scan>Revísate gratis</a>
+  <a data-i18n="296" class="btn btn-magenta" id="btn-agendar-barra" data-conversion="true" href="#agendar">Agendar mi Ruta</a>
 </div>
 
-<a data-i18n-a="aria-label:55" class="wa-float" id="btn-whatsapp-flotante" data-conversion="true" href="https://wa.me/526563462229" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.27-1.6a12.1 12.1 0 0 0 3.77.6C22.68 28 28 22.64 28 16.03 28 9.4 22.68 3 16.04 3zm0 22.82c-1.2 0-2.38-.2-3.5-.6l-.25-.09-4.9.95.98-4.73-.17-.27a9.83 9.83 0 0 1-1.52-5.1c0-5.43 4.44-9.84 9.36-9.84 5.24 0 9.53 4.4 9.53 9.89 0 5.45-4.3 9.79-9.53 9.79zm5.34-7.34c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.94-.93 1.13-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.08-.15-.66-1.58-.9-2.17-.24-.57-.48-.49-.66-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43 0 1.43 1.05 2.82 1.19 3.01.15.2 2.06 3.14 4.98 4.4.7.3 1.24.48 1.67.61.7.22 1.33.19 1.83.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34z"/></svg></a>
-<a data-i18n="286" class="scan-float" id="btn-nexscan-flotante" data-conversion="true" href="#nexscan" data-scan><span class="scan-orb sm" aria-hidden="true"></span>Consulta digital gratis</a>
+<a data-i18n-a="aria-label:56" class="wa-float" id="btn-whatsapp-flotante" data-conversion="true" href="https://wa.me/526563462229" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.27-1.6a12.1 12.1 0 0 0 3.77.6C22.68 28 28 22.64 28 16.03 28 9.4 22.68 3 16.04 3zm0 22.82c-1.2 0-2.38-.2-3.5-.6l-.25-.09-4.9.95.98-4.73-.17-.27a9.83 9.83 0 0 1-1.52-5.1c0-5.43 4.44-9.84 9.36-9.84 5.24 0 9.53 4.4 9.53 9.89 0 5.45-4.3 9.79-9.53 9.79zm5.34-7.34c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.94-.93 1.13-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.08-.15-.66-1.58-.9-2.17-.24-.57-.48-.49-.66-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43 0 1.43 1.05 2.82 1.19 3.01.15.2 2.06 3.14 4.98 4.4.7.3 1.24.48 1.67.61.7.22 1.33.19 1.83.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34z"/></svg></a>
+<a data-i18n="297" class="scan-float" id="btn-nexscan-flotante" data-conversion="true" href="#nexscan" data-scan><span class="scan-orb sm" aria-hidden="true"></span>Revísate gratis</a>
 
-<script>window.I18N_B=["<a href=\"#ruta\">Molar Path<\/a> <a href=\"#precio\">Pricing<\/a> <a href=\"#aseguranzas\">Insurance<\/a> <a href=\"#resenas\">Reviews<\/a> <a href=\"#sucursales\">Locations<\/a>", "Digital checkup", "Book", "NexSmile Method · In Juárez since 2012", "<span class=\"ln in-2\">We're not your<\/span> <span class=\"ln in-3 grad\">usual dentists.<\/span>", "We have one method, and we apply it the same way with every patient. No exceptions.", "<b>Understand<\/b><span>First, we understand your mouth.<\/span>", "<b>Explain<\/b><span>We find out why it happened.<\/span>", "<b class=\"hl\">Resolve<\/b><span>And we fix it in order: urgent things first.<\/span>", "“Brilliantly simple.”<span>NexSmile Method<\/span>", "<span aria-hidden=\"true\" class=\"scan-orb btn-orb-dot\"><\/span>Check your mouth for free", "Book my Molar Path", "Price in writing", "6 to 12 biweekly payments", "U.S. dental insurance accepted", "Dental surgeons <b>trained at UNAM<\/b> · Creators of the <b>NexSmile Method<\/b>", "<span>Our office: during your exam, you see everything on the screen, right in front of you.<\/span><span>Molar 1 Zaragoza · Molar 2 López Mateos<\/span>", "Before we touch a single tooth, you already know <span class=\"hl\">what you need, what comes first and how much it costs.<\/span>", "That's the Molar Path: a 50-point clinical exam with an intraoral camera on screen, your plan in a traffic-light system and a clear price from the first visit. No surprises.", "I want my Molar Path", "Your first investment is <strong>$1,000 MXN<\/strong>. If you start your treatment that same day, <strong>it's credited to your total<\/strong>. And if you don't leave with your Molar Path, your dental cleaning is on us.", "<b>Since 2012<\/b><span>caring for smiles in Ciudad Juárez<\/span>", "<b>4.9 ★<\/b><span>on Google, with 337 reviews across our two clinics<\/span>", "<b>50 points<\/b><span>checked with an intraoral camera, right in front of you<\/span>", "<b>In writing<\/b><span>your Molar Guarantee, signed from day one<\/span>", "Google reviews", "Don't take our word for it.", "337 patients say it on Google: 4.9 stars across our two clinics. Real reviews, translated from Spanish — see the originals on each profile.", "C. Oaxaca 1050, Col. Morelos 3, Juárez, Chih.", "<span class=\"score\">4.9<\/span> <span aria-hidden=\"true\" class=\"stars\">★★★★★<\/span><span class=\"sr-only\">4.9 out of 5 stars<\/span> <span class=\"count\">· 180 reviews<\/span>", "See on Google ↗", "<span class=\"score\">4.9<\/span> <span aria-hidden=\"true\" class=\"stars\">★★★★★<\/span><span class=\"sr-only\">4.9 out of 5 stars<\/span> <span class=\"count\">· 157 reviews<\/span>", "See on Google ↗", "Excellent service 👍<br/>Very attentive, and they explained everything really well to me and my wife.<br/>Thank you!", "<b>Daniel Villa<\/b>Google review", "Excellent service 10/10, super friendly and professional", "<b>Alexandra Kleinemberg<\/b>Google review", "Excellent service", "<b>Marisol Labrado<\/b>Google review", "Excellent care, very attentive and fast. I recommend them", "<b>Miriam Ivett Sánchez Baca<\/b>Google review", "They take great care of you and give you personalized treatment", "<b>Gatito Naranja<\/b>Google review", "Good day, sharing my experience: at the office near the Salesianos they treated me very well a few months ago, they managed to save my tooth, and now I'm back with my daughter so she can be seen too.", "<b>Cynthia Navarro<\/b>Google review", "Excellent service", "<b>Dalia Diaz<\/b>Google review", "Great care from the doctor, she explains really well what's going on and what she's going to do, and the girl at the front desk was very attentive too. Thank you so much", "<b>Leonor Castillo<\/b>Google review", "Super nice and very friendly, they make you feel comfortable and happy, and they see you without an appointment", "<b>Alejandra Martinez<\/b>Google review", "This is my second appointment at Molar Company and it has been excellent care and excellent service. I haven't had any discomfort after my treatment. I did my complete dental treatment, got a discount when I paid, and they adjust to your needs — in my case, the timing of my appointments.", "<b>Elena Duran<\/b>Google review", "Excellent service from the whole staff, very friendly, explanation and evaluation 1000/10", "<b>daisy orocio<\/b>Google review", "The doctor and the young lady at the front desk are very friendly", "<b>Lizbeth Ponce<\/b>Google review", "Excellent care at all times!", "<b>Casandra Trevizo<\/b>Google review", "100 percent recommended, very friendly. I really liked my experience, my first time", "<b>Lizeth julieta Lopez reyna<\/b>Google review", "Excellent and very thorough service", "<b>Vanessa Limas<\/b>Google review", "Excellent care and service, very thorough. Thank you so much 🫂", "<b>Perla<\/b>Google review", "Hear it from them.", "Real testimonials from Molar patients. Press play with sound on.", "Swipe to see more →", "Real results.", "Want to see more? Find all our testimonials on our social media.", "All Molar 1 reviews ↗", "All Molar 2 reviews ↗", "Intraoral camera on screen", "We don't ask you to trust us. <span class=\"hl\">We show you.<\/span>", "We explain your mouth on screen, tooth by tooth, with an intraoral camera. You see exactly what you have.", "<b>No secrets.<\/b> What we see, you see.", "<b>No “just trust me.”<\/b> No being told you have something and being left wondering.", "<b>No imagining teeth.<\/b> You don't have to guess if it's true: you're seeing it.", "I want to see my mouth on screen", "<span aria-hidden=\"true\" class=\"rec\"><\/span>Dr. Jorge López Juárez, with a patient", "Your mouth, documented in clinical photos.", "Doctor Chingón. That's how we work.", "The NexSmile Method", "Understand. Explain. Resolve.", "We don't improvise. Every patient goes through the same four steps, in the same order. That's how our method works — and that's why it works so well.", "Understand your mouth", "First, you. Take your <b>NexScan Digital Checkup<\/b>: 2 minutes, free, right here. You arrive knowing where to start.", "Understand why it happened", "No one treats what they haven't diagnosed. In your <b>Molar Path<\/b> we check 50 points with a camera on screen: what you have, why it happened, what comes first and how much it costs.", "Resolve it with a plan", "Your complete treatment, in order and all at once. <b>One single investment<\/b>, clear and in writing from the start.", "We protect your investment", "Your <b>Molar Guarantee in writing<\/b> and maintenance every 6 months. What you invested in your smile is taken care of.", "Our rule", "This is our method.<br/><span class=\"hl\">And we don't change it.<\/span>", "Not for a rush, not for price, not because “it's just one tooth.” It has worked in Juárez for years, and our patients and all our reviews back it up.", "“What if I just want one tooth fixed?”", "We'll fix it. But first, your Molar Path. Treating one tooth without seeing your whole mouth is guessing, <b>and here we don't guess.<\/b>", "<b>2012<\/b><span>in Ciudad Juárez<\/span>", "<b>4.9 ★<\/b><span>337 reviews on Google<\/span>", "<b>UNAM<\/b><span>trained dental surgeons<\/span>", "<b>1 method<\/b><span>the same one, for every patient<\/span>", "Founders", "Dr. Jorge López Juárez<br/>and Dr. Magaly Franco", "Dental surgeons trained at UNAM. In Ciudad Juárez since 2012. Creators of the NexSmile Method, the same one our whole team applies today across the Molar Company clinic network.", "I want to be treated like this", "See the Molar Path <span aria-hidden=\"true\">›<\/span>", "In the media", "You've seen and heard us.", "We've talked about the NexSmile Method on EXA 98.3, and Black Magazine has covered us. What we say in the media is exactly what we do in the chair.", "New", "Your mouth, in 2 minutes.", "Molar's Digital Checkup. Answer right here, no download needed, and get your oral traffic-light result instantly. Free.", "<span aria-hidden=\"true\" class=\"scan-orb btn-orb-dot\"><\/span>Start for free", "How it works <span aria-hidden=\"true\">›<\/span>", "<b>2 min<\/b><span>11 one-tap questions, no confusing words.<\/span>", "<b>Traffic light<\/b><span>Your result instantly: what's worth checking first.<\/span>", "<b>WhatsApp<\/b><span>Save it on your phone to keep it handy.<\/span>", "Educational tool: it is not a diagnosis and does not replace a professional exam.", "The Molar Path, step by step.", "This is how we work with every patient, without skipping steps. First your Path with a Molar doctor; a specialist comes in only when your plan calls for it.", "Start my Path", "Red — Urgent", "What can't wait because it gets worse, hurts or costs more later.", "Pain or infection", "Deep cavity", "Fractured tooth", "Yellow — Scheduled", "What's worth treating in this plan, in order, before it becomes urgent.", "Pending fillings and crowns", "Scheduled root canal", "Gum treatment", "Green — Can wait", "Cosmetic or preventive work that starts whenever you decide. No pressure.", "Whitening", "Smile design", "Maintenance every 6 months", "This is what your visit at Molar looks like", "Fast. In order.<br/><span class=\"hl\">With dates from day one.<\/span>", "From your first visit we give you your itinerary: dates, treatments and how long each appointment takes. Fewer trips to the chair and no treatments that drag on for months. Coming from the U.S.? We can treat you within a week.", "I want my itinerary", "Treatments, in plain words.", "This is what you gain with each one. But the order isn't decided by a menu or a salesperson: your Molar Path sets it.", "Cleaning", "Healthy gums and fresh breath. The foundation for everything else.", "Fillings", "Cavities filled the same day, in your tooth's color. Eat without fear today.", "Root canal", "Save your tooth and stop the pain, without pulling it.", "Orthodontics", "Braces with follow-up and a clear plan, not a leap in the dark.", "Implants", "Bite again with a fixed tooth, just like your own.", "Smile design", "The smile you want, planned before touching a single tooth.", "Crowns and prosthetics", "Strong teeth again, so you can chew anything.", "Surgery and extractions", "When a tooth can't be saved, it comes out with no drama and with a replacement plan.", "<span aria-hidden=\"true\" class=\"scan-orb\"><\/span> <span><b>Not sure which one you need?<\/b> Take your NexScan Digital Checkup and find out where to start, in 2 minutes.<\/span> <span class=\"scan-invite-go\">Start<\/span>", "Clear pricing from the first visit.", "Here there's no “it depends” or “we'll see later.” You know how much it is, what's included and how you pay, before you decide.", "Your first investment is the Molar Consultation", "50-point clinical exam, and we show you all your teeth with a camera on screen", "Your Molar Path in traffic-light colors: what's urgent and what can wait", "Written estimate and itinerary", "If you start your treatment that day, the $1,000 MXN is credited to your total", "If you don't leave with your Molar Path, your cleaning is on us", "See our payment options", "We have great payment options so your treatment doesn't have to wait. Ask us and choose the one that works best for you.", "Ask about current discounts", "We have discounts based on your treatment and how you pay. When you book your Path we'll tell you which ones apply to you — no fine print.", "No surprises. With a written guarantee.", "Every treatment comes with your signed Molar Guarantee: what it covers, for how long and what happens if something doesn't go as planned. Not a verbal promise — it's on paper.", "And from day one you have your itinerary in writing: dates, treatments and how long each appointment takes. Coming from the U.S.? We can treat you within a week.", "<b>If you don't leave with your Molar Path, your cleaning is on us.<\/b> <span>That's how sure we are you'll leave knowing what you have, what comes first and how much it costs.<\/span>", "Reference prices in Mexican pesos. The final cost is confirmed in writing in your Molar Path before any treatment begins. Financing is subject to approval by the lender; check rates and terms before signing.", "U.S. dental insurance", "You already pay for your U.S. dental insurance. Use it in Juárez.", "We work with the main U.S. dental insurance companies. Get treated minutes from the bridge, with your Molar Path and your coverage reviewed before you cross.", "Have a different U.S. dental insurance plan? <a class=\"link\" id=\"btn-whatsapp-otro-seguro\" data-conversion=\"true\" href=\"https://wa.me/526563462229?text=Hi%20Molar%20Company%2C%20%28English%2C%20please%29.%20I%20have%20another%20U.S.%20dental%20insurance%20plan%20and%20I%27d%20like%20to%20verify%20my%20coverage%20before%20my%20visit.\" target=\"_blank\" rel=\"noopener\">Message us on WhatsApp<\/a> and we'll help you verify your coverage before your visit.", "What does your plan cover here? Ask us in 30 seconds.", "With most plans, the annual benefit you don't use <b>doesn't roll over<\/b>: you lose it.", "Many plans reset your benefit every year, usually on January 1.", "We review your policy and tell you what it covers and how much you'd pay, before your appointment.", "Your insurance", "Other / not sure", "Your name", "Your WhatsApp", "Privacy notice", "Ask about my insurance", "WhatsApp opens with your message ready to send. Coverage depends on each plan; we review it with you before your visit.", "Meet the team", "This is us.<br/><span class=\"hl\">We smile even more in person.<\/span>", "Dental surgeons trained at UNAM and a team trained in the NexSmile Method. At Molar Company we all work the same way, and when your Path calls for it, our Molar Company specialist network steps in.", "Director and founder · UNAM-trained dental surgeon", "Professional license 6479048", "He always looks for the best team and the best materials, and he loves chatting with his patients. He works just like everyone at Molar: first he understands your mouth, takes care of what’s urgent and never sells you what you don’t need.", "General manager and founder · UNAM-trained dental surgeon", "Professional license 6267669", "She conducts the orchestra and looks after every detail of your visit. She trains the team so that your experience, and every team member's, is unforgettable.", "Molar lead · Molar 2", "An expert in diagnosis, cosmetic dentistry and TMJ. Before improving your smile he checks your bite so your investment pays off, and if you don’t need to spend, he won’t sell it to you. His motto: “If you don’t bite right, nothing works.”", "Molar 1 lead · Zaragoza", "Dental surgeon, UACJ · Professional license 13697469", "Excellent at diagnosing and solving things on the spot: she won’t let you leave in pain. She’s straight with you: if something isn’t right for you, she won’t sell it, and she always looks for the treatment that works best for you in the long run.", "Molar host", "Molar’s control tower. She makes sure every process is followed and the service is the same at either clinic, and she keeps the team together so everything flows day by day.", "Molar host", "Organized, with a memory that never fails. She arranges the schedule so everything runs without hiccups, and she chases the labs so your treatment doesn’t fall behind.", "I want them to treat me", "First, check your mouth for free", "Two clinics in Ciudad Juárez.", "Pick the one closest to you. Both work the same way: same hours, same method, same guarantee.", "<span>Phone<\/span><b><a href=\"tel:+526561150715\" id=\"btn-tel-molar1\" data-conversion=\"true\">656 115 0715<\/a><\/b>", "<span>Monday to Friday<\/span><b>9:00 – 18:00<\/b>", "<span>Saturday<\/span><b>9:00 – 15:00<\/b>", "<span>Last appointment<\/span><b>1 hour before closing<\/b>", "<span>On Google<\/span><b>4.9 ★ · 180 reviews<\/b>", "Directions ↗", "<span>Phone<\/span><b><a href=\"tel:+526563462229\" id=\"btn-tel-molar2\" data-conversion=\"true\">656 346 2229<\/a><\/b>", "<span>Monday to Friday<\/span><b>9:00 – 18:00<\/b>", "<span>Saturday<\/span><b>9:00 – 15:00<\/b>", "<span>Last appointment<\/span><b>1 hour before closing<\/b>", "<span>On Google<\/span><b>4.9 ★ · 157 reviews<\/b>", "Directions ↗", "Common questions, straight answers.", "How much is the first visit?", "The Molar Consultation costs $1,000 MXN and includes the 50-point exam with a camera on screen, your Molar Path in traffic-light colors and a written estimate. If you start your treatment that same day, that $1,000 MXN is credited to your total.", "What if I only want one specific treatment?", "We'll do it, but first you go through the Molar Path. Many times “just one filling” hides something red that's worth seeing first. You decide with the full map in your hands.", "Can I pay without a credit card?", "Yes. You can pay in 6 to 12 biweekly installments without a credit card. Your installment amount is in writing in your Path, before you start.", "How long will my whole treatment take?", "It depends on your plan, but you know from day one: we give you your itinerary with dates, treatments and how long each appointment takes. We work fast and in order, with no treatments that drag on for months. If you're coming from the U.S., we can treat you within a week.", "What payment options and discounts do you have?", "We accept 6 to 12 biweekly installments without a credit card, credit or debit cards, cash and bank transfer. We also have discounts based on your treatment and how you pay: when you book, we'll tell you which ones apply to you.", "What guarantee do I get?", "The Molar Guarantee, in writing: what your treatment covers, for how long and what we do if something doesn't go as planned. We give it to you signed.", "Do you accept my U.S. dental insurance?", "Yes. We work with the main U.S. dental insurance companies. Before your appointment we review your policy and tell you what it covers and how much you'd pay. Coverage depends on each plan.", "Do you see patients from El Paso?", "Yes, we're in Ciudad Juárez, minutes from the border crossing. And not just from El Paso: patients also visit us from Denver, Albuquerque, Odessa, Dallas, Chicago, Santa Ana, California and anywhere in the U.S. Book on WhatsApp, go through your Molar Path, and in that same visit you leave with a plan, a price and dates.", "Book your Molar Path.", "Your spot is reserved on WhatsApp. Fill in your details, send us the message with one tap and we'll confirm your time.", "“We're waiting for you.”<span>Dr. Jorge López Juárez<\/span>", "Your name", "Your WhatsApp", "Location", "Whichever is closest to me", "What brings you in?", "I want my Molar Path (not sure what I need)", "I have a toothache", "Cleaning", "Braces / orthodontics", "Implant", "Smile design", "Check my U.S. dental insurance", "Other treatment", "When works for you?", "As soon as possible", "Weekday morning", "Weekday afternoon", "Saturday", "Privacy notice", "Your message, ready to send", "Send on WhatsApp", "Copy message", "Hours: Monday to Friday 9:00–18:00 and Saturday 9:00–15:00; last appointment 1 hour before closing. You can also call us: Molar 1 <a class=\"link\" href=\"tel:+526561150715\" id=\"btn-tel-molar1-agendar\" data-conversion=\"true\">656 115 0715<\/a> · Molar 2 <a class=\"link\" href=\"tel:+526563462229\" id=\"btn-tel-molar2-agendar\" data-conversion=\"true\">656 346 2229<\/a>.", "Ciudad Juárez, Chihuahua, Mexico<br/>Molar 1 Zaragoza · <a href=\"tel:+526561150715\" id=\"btn-tel-molar1-pie\" data-conversion=\"true\">+52 656 115 0715<\/a><br/>Molar 2 López Mateos · <a href=\"tel:+526563462229\" id=\"btn-tel-molar2-pie\" data-conversion=\"true\">+52 656 346 2229<\/a>", "Privacy notice", "Privacy notice", "Cookie policy", "Terms and legal notice", "Cookie preferences", "Dr. Jorge López Juárez, dental surgeon, National Autonomous University of Mexico (UNAM), professional license 6479048. Dr. Magaly Franco Bustamante, dental surgeon, National Autonomous University of Mexico (UNAM), professional license 6267669. Dr. Frida Alvarado, dental surgeon, Autonomous University of Ciudad Juárez (UACJ), professional license 13697469.", "If you have severe pain, facial swelling or fever, call us or go to the emergency room.", "© 2026 Molar Company Dental Group, S. de R.L. de C.V. Molar Company®, NexSmile® and Sonríe chingón® are registered trademarks.", "We use necessary cookies to run this site and, if you accept, Google and Meta measurement and advertising cookies to know which ads brought you here. We never send them your health data.", "Accept all", "Necessary only", "Settings", "Cookie policy", "Privacy notice", "Digital checkup", "Book my Path", "<span aria-hidden=\"true\" class=\"scan-orb sm\"><\/span>Free digital checkup"];window.I18N_A=["Molar Company, go to top", "Molar Company", "Sections", "Idioma / Language", "NexSmile Method: Understand, Explain, Resolve", "UNAM crest", "Molar Company office with a dental chair and a screen to see your exam", "Previous reviews", "Next reviews", "Go to a group of reviews", "Video testimonial from a Molar Company patient who came in with jaw pain", "Video testimonial from Conny, a Molar Company orthodontics patient", "Video testimonial from Carlos, a Molar Company patient", "Video testimonial from a Molar Company patient", "Video testimonial from a Molar Company patient", "Smile after treatment at Molar Company, case 1", "Smile before treatment at Molar Company, case 1", "Slide to compare before and after, case 1", "Smile after treatment at Molar Company, case 2", "Smile before treatment at Molar Company, case 2", "Slide to compare before and after, case 2", "Smile after treatment at Molar Company, case 3", "Smile before treatment at Molar Company, case 3", "Slide to compare before and after, case 3", "Smile after treatment at Molar Company, case 4", "Smile before treatment at Molar Company, case 4", "Slide to compare before and after, case 4", "Dr. Jorge López Juárez treating a patient at Molar Company", "How we work", "Clinical photo of a patient's teeth at Molar Company", "Molar Company doctor wearing a cap embroidered “Doctor Chingón” in front of the office screen", "Dr. Jorge López Juárez and Dr. Magaly Franco, creators of the NexSmile Method, in Black Magazine", "Dr. Jorge López Juárez on air in the radio booth", "Dr. Jorge López Juárez in the EXA booth", "Dr. Jorge López Juárez at EXA 98.3", "Molar Path steps", "Molar Company office with the “Sonríe Chingón, sin llorar en el sillón” sign", "Go to a group of insurance companies", "E.g. Laura Smith", "E.g. 915 000 0000", "Dr. Jorge López Juárez, Molar Company team", "Dr. Magaly Franco, Molar Company team", "Dr. Mauricio Carrillo, Molar Company team", "Dr. Frida Alvarado, Molar Company team", "Lesly, Molar Company team", "Diana, Molar Company team", "Close", "Molar Company storefront at Molar 1, Zaragoza", "Molar Company Dental Clinic storefront at night", "Dr. Jorge López Juárez welcoming you at the Molar Company office", "E.g. Mary Johnson", "E.g. 915 000 0000", "Smile chingón, no crying in the chair", "Legal notices", "Cookie notice", "Message us on WhatsApp"];</script>
+<script>window.I18N_B=["<a href=\"#ruta\">Molar Path<\/a> <a href=\"#precio\">Pricing<\/a> <a href=\"#aseguranzas\">Insurance<\/a> <a href=\"#resenas\">Reviews<\/a> <a href=\"#sucursales\">Locations<\/a>", "Free self-check", "Book", "NexSmile Method · In Juárez since 2012", "<span class=\"ln in-2\">We're not your<\/span> <span class=\"ln in-3 grad\">usual dentists.<\/span>", "We have one method, and we apply it the same way with every patient. No exceptions.", "<b>Understand<\/b><span>First, we understand your mouth.<\/span>", "<b>Explain<\/b><span>We find out why it happened.<\/span>", "<b class=\"hl\">Resolve<\/b><span>And we fix it in order: urgent things first.<\/span>", "“Brilliantly simple.”<span>NexSmile Method<\/span>", "<span aria-hidden=\"true\" class=\"scan-orb btn-orb-dot\"><\/span>Free self-check", "Book my Molar Path", "Price in writing", "6 to 12 biweekly payments", "U.S. dental insurance accepted", "Dental surgeons <b>trained at UNAM<\/b> · Creators of the <b>NexSmile Method<\/b>", "<span>Our office: during your exam, you see everything on the screen, right in front of you.<\/span><span>Molar 1 Zaragoza · Molar 2 López Mateos<\/span>", "Before we touch a single tooth, you already know <span class=\"hl\">what you need, what comes first and how much it costs.<\/span>", "That's the Molar Path: a 50-point clinical exam with an intraoral camera on screen, your plan in a traffic-light system and a clear price from the first visit. No surprises.", "I want my Molar Path", "Your first investment is <strong>$1,000 MXN<\/strong>. If you start your treatment that same day, <strong>it's credited to your total<\/strong>. And if you don't leave with your Molar Path, your dental cleaning is on us.", "<b>Since 2012<\/b><span>caring for smiles in Ciudad Juárez<\/span>", "<b>4.9 ★<\/b><span>on Google, with 337 reviews across our two clinics<\/span>", "<b>50 points<\/b><span>checked with an intraoral camera, right in front of you<\/span>", "<b>In writing<\/b><span>your Molar Guarantee, signed from day one<\/span>", "Google reviews", "Don't take our word for it.", "337 patients say it on Google: 4.9 stars across our two clinics. Real reviews, translated from Spanish — see the originals on each profile.", "C. Oaxaca 1050, Col. Morelos 3, Juárez, Chih.", "<span class=\"score\">4.9<\/span> <span aria-hidden=\"true\" class=\"stars\">★★★★★<\/span><span class=\"sr-only\">4.9 out of 5 stars<\/span> <span class=\"count\">· 180 reviews<\/span>", "See on Google ↗", "<span class=\"score\">4.9<\/span> <span aria-hidden=\"true\" class=\"stars\">★★★★★<\/span><span class=\"sr-only\">4.9 out of 5 stars<\/span> <span class=\"count\">· 157 reviews<\/span>", "See on Google ↗", "Excellent service 👍<br/>Very attentive, and they explained everything really well to me and my wife.<br/>Thank you!", "<b>Daniel Villa<\/b>Google review", "Excellent service 10/10, super friendly and professional", "<b>Alexandra Kleinemberg<\/b>Google review", "Excellent service", "<b>Marisol Labrado<\/b>Google review", "Excellent care, very attentive and fast. I recommend them", "<b>Miriam Ivett Sánchez Baca<\/b>Google review", "They take great care of you and give you personalized treatment", "<b>Gatito Naranja<\/b>Google review", "Good day, sharing my experience: at the office near the Salesianos they treated me very well a few months ago, they managed to save my tooth, and now I'm back with my daughter so she can be seen too.", "<b>Cynthia Navarro<\/b>Google review", "Excellent service", "<b>Dalia Diaz<\/b>Google review", "Great care from the doctor, she explains really well what's going on and what she's going to do, and the girl at the front desk was very attentive too. Thank you so much", "<b>Leonor Castillo<\/b>Google review", "Super nice and very friendly, they make you feel comfortable and happy, and they see you without an appointment", "<b>Alejandra Martinez<\/b>Google review", "This is my second appointment at Molar Company and it has been excellent care and excellent service. I haven't had any discomfort after my treatment. I did my complete dental treatment, got a discount when I paid, and they adjust to your needs — in my case, the timing of my appointments.", "<b>Elena Duran<\/b>Google review", "Excellent service from the whole staff, very friendly, explanation and evaluation 1000/10", "<b>daisy orocio<\/b>Google review", "The doctor and the young lady at the front desk are very friendly", "<b>Lizbeth Ponce<\/b>Google review", "Excellent care at all times!", "<b>Casandra Trevizo<\/b>Google review", "100 percent recommended, very friendly. I really liked my experience, my first time", "<b>Lizeth julieta Lopez reyna<\/b>Google review", "Excellent and very thorough service", "<b>Vanessa Limas<\/b>Google review", "Excellent care and service, very thorough. Thank you so much 🫂", "<b>Perla<\/b>Google review", "Hear it from them.", "Real testimonials from Molar patients.", "Swipe to see more →", "Real results.", "Want to see more? Find all our testimonials on our social media.", "All Molar 1 reviews ↗", "All Molar 2 reviews ↗", "Intraoral camera on screen", "We don't ask you to trust us. <span class=\"hl\">We show you.<\/span>", "We explain your mouth on screen, tooth by tooth, with an intraoral camera. You see exactly what you have.", "<b>No secrets.<\/b> What we see, you see.", "<b>No “just trust me.”<\/b> No being told you have something and being left wondering.", "<b>No imagining teeth.<\/b> You don't have to guess if it's true: you're seeing it.", "I want to see my mouth on screen", "<span aria-hidden=\"true\" class=\"rec\"><\/span>Dr. Jorge López Juárez, with a patient", "Your mouth, documented in clinical photos.", "Doctor Chingón. That's how we work.", "Understand. Explain. Resolve.", "We don't improvise. Every patient goes through the same four steps, in the same order. That's how our method works — and that's why it works so well.", "Understand your mouth", "First, you. Check yourself with <b>NexScan<\/b>: 2 minutes, free, from your phone. You arrive knowing where to start.", "Understand why it happened", "No one treats what they haven't diagnosed. In your <b>Molar Path<\/b> we check 50 points with a camera on screen: what you have, why it happened, what comes first and how much it costs.", "Resolve it with a plan", "Your complete treatment, in order and all at once. <b>One single investment<\/b>, clear and in writing from the start.", "We protect your investment", "Your <b>Molar Guarantee in writing<\/b> and maintenance every 6 months. What you invested in your smile is taken care of.", "Our rule", "This is our method.<br/><span class=\"hl\">And we don't change it.<\/span>", "Not for a rush, not for price, not because “it's just one tooth.” It has worked in Juárez for years, and our patients and all our reviews back it up.", "“What if I just want one tooth fixed?”", "We'll fix it. But first, your Molar Path. Treating one tooth without seeing your whole mouth is guessing, <b>and here we don't guess.<\/b>", "<b>2012<\/b><span>in Ciudad Juárez<\/span>", "<b>4.9 ★<\/b><span>337 reviews on Google<\/span>", "<b>UNAM<\/b><span>trained dental surgeons<\/span>", "<b>1 method<\/b><span>the same one, for every patient<\/span>", "Founders", "Dr. Jorge López Juárez<br/>and Dr. Magaly Franco", "Dental surgeons trained at UNAM. In Ciudad Juárez since 2012. Creators of the NexSmile Method, the same one our whole team applies today across the Molar Company clinic network.", "I want to be treated like this", "See the Molar Path <span aria-hidden=\"true\">›<\/span>", "In the media", "You've seen and heard us.", "We've talked about the NexSmile Method on EXA 98.3, and Black Magazine has covered us. What we say in the media is exactly what we do in the chair.", "New", "Your mouth, in 2 minutes.", "Check yourself for free from your phone, from home. Answer right here, no download needed, and get your oral traffic-light result instantly.", "<span aria-hidden=\"true\" class=\"scan-orb btn-orb-dot\"><\/span>Start for free", "How it works <span aria-hidden=\"true\">›<\/span>", "<b>2 min<\/b><span>11 one-tap questions, no confusing words.<\/span>", "<b>Traffic light<\/b><span>Your result instantly: what's worth checking first.<\/span>", "<b>WhatsApp<\/b><span>Save it on your phone to keep it handy.<\/span>", "Educational tool: it is not a diagnosis and does not replace a professional exam.", "The Molar Path, step by step.", "This is how we work with every patient, without skipping steps. First your Path with a Molar doctor; a specialist comes in only when your plan calls for it.", "Start my Path", "Red — Urgent", "What can't wait because it gets worse, hurts or costs more later.", "Pain or infection", "Deep cavity", "Fractured tooth", "Yellow — Scheduled", "What's worth treating in this plan, in order, before it becomes urgent.", "Pending fillings and crowns", "Scheduled root canal", "Gum treatment", "Green — Can wait", "Cosmetic or preventive work that starts whenever you decide. No pressure.", "Whitening", "Smile design", "Maintenance every 6 months", "This is what your visit at Molar looks like", "Fast. In order.<br/><span class=\"hl\">With dates from day one.<\/span>", "From your first visit we give you your itinerary: dates, treatments and how long each appointment takes. Fewer trips to the chair and no treatments that drag on for months. Coming from the U.S.? We can treat you within a week.", "I want my itinerary", "Treatments, in plain words.", "This is what you gain with each one. But the order isn't decided by a menu or a salesperson: your Molar Path sets it.", "Cleaning", "Healthy gums and fresh breath. The foundation for everything else.", "Fillings", "Cavities filled the same day, in your tooth's color. Eat without fear today.", "Root canal", "Save your tooth and stop the pain, without pulling it.", "Orthodontics", "Braces with follow-up and a clear plan, not a leap in the dark.", "Implants", "Bite again with a fixed tooth, just like your own.", "Smile design", "The smile you want, planned before touching a single tooth.", "Crowns and prosthetics", "Strong teeth again, so you can chew anything.", "Surgery and extractions", "When a tooth can't be saved, it comes out with no drama and with a replacement plan.", "<span aria-hidden=\"true\" class=\"scan-orb\"><\/span> <span><b>Not sure which one you need?<\/b> Check yourself for free with NexScan and find out where to start, in 2 minutes.<\/span> <span class=\"scan-invite-go\">Start<\/span>", "Clear pricing from the first visit.", "Here there's no “it depends” or “we'll see later.” You know how much it is, what's included and how you pay, before you decide.", "Your first investment is the Molar Consultation", "50-point clinical exam, and we show you all your teeth with a camera on screen", "Your Molar Path in traffic-light colors: what's urgent and what can wait", "Written estimate and itinerary", "If you start your treatment that day, the $1,000 MXN is credited to your total", "If you don't leave with your Molar Path, your cleaning is on us", "See our payment options", "We have great payment options so your treatment doesn't have to wait. Ask us and choose the one that works best for you.", "Ask about current discounts", "We have discounts based on your treatment and how you pay. When you book your Path we'll tell you which ones apply to you — no fine print.", "No surprises. With a written guarantee.", "Every treatment comes with your signed Molar Guarantee: what it covers, for how long and what happens if something doesn't go as planned. Not a verbal promise — it's on paper.", "And from day one you have your itinerary in writing: dates, treatments and how long each appointment takes. Coming from the U.S.? We can treat you within a week.", "<b>If you don't leave with your Molar Path, your cleaning is on us.<\/b> <span>That's how sure we are you'll leave knowing what you have, what comes first and how much it costs.<\/span>", "Reference prices in Mexican pesos. The final cost is confirmed in writing in your Molar Path before any treatment begins. Financing is subject to approval by the lender; check rates and terms before signing.", "U.S. dental insurance", "You already pay for your U.S. dental insurance. Use it in Juárez.", "We work with the main U.S. dental insurance companies. Get treated minutes from the bridge, with your Molar Path and your coverage reviewed before you cross.", "No insurance? <b>We'll still take care of you.<\/b> Pay in dollars or pesos, with a clear price from your Molar Path.", "Have a different U.S. dental insurance plan? <a class=\"link\" id=\"btn-whatsapp-otro-seguro\" data-conversion=\"true\" href=\"https://wa.me/526563462229?text=Hi%20Molar%20Company%2C%20%28English%2C%20please%29.%20I%20have%20another%20U.S.%20dental%20insurance%20plan%20and%20I%27d%20like%20to%20verify%20my%20coverage%20before%20my%20visit.\" target=\"_blank\" rel=\"noopener\">Message us on WhatsApp<\/a> and we'll help you verify your coverage before your visit.", "What does your plan cover here? Ask us in 30 seconds.", "With most plans, the annual benefit you don't use <b>doesn't roll over<\/b>: you lose it.", "Many plans reset your benefit every year, usually on January 1.", "We review your policy and tell you what it covers and how much you'd pay, before your appointment.", "Your insurance", "Other / not sure", "Your name", "Your WhatsApp", "Privacy notice", "Ask about my insurance", "WhatsApp opens with your message ready to send. Coverage depends on each plan; we review it with you before your visit.", "NexSmile Connect · Coming from the U.S.?", "Your dental itinerary, ready before you cross.", "In a free video call we learn what you need, so when you arrive the specialists, the lab and the whole team are ready for you.", "We give you your appointment plan before you come.", "You go straight to your treatment, everything ready.", "We guide you step by step to our door.", "We review your policy before your visit.", "We'll still take care of you: pay in dollars, with a clear price.", "We'll tell you where the good ones are.", "Plan my itinerary", "NexSmile Connect is an interview to plan your visit, not a consultation or a diagnosis.", "Meet the team", "This is us.<br/><span class=\"hl\">We smile even more in person.<\/span>", "Dental surgeons trained at UNAM and a team trained in the NexSmile Method. At Molar Company we all work the same way, and when your Path calls for it, our Molar Company specialist network steps in.", "Director and founder · UNAM-trained dental surgeon", "Professional license 6479048", "He always looks for the best team and the best materials, and he loves chatting with his patients. He works just like everyone at Molar: first he understands your mouth, takes care of what’s urgent and never sells you what you don’t need.", "General manager and founder · UNAM-trained dental surgeon", "Professional license 6267669", "She conducts the orchestra and looks after every detail of your visit. She trains the team so that your experience, and every team member's, is unforgettable.", "Molar lead · Molar 2", "An expert in diagnosis, cosmetic dentistry and TMJ. Before improving your smile he checks your bite so your investment pays off, and if you don’t need to spend, he won’t sell it to you. His motto: “If you don’t bite right, nothing works.”", "Molar 1 lead · Zaragoza", "Dental surgeon, UACJ · Professional license 13697469", "Excellent at diagnosing and solving things on the spot: she won’t let you leave in pain. She’s straight with you: if something isn’t right for you, she won’t sell it, and she always looks for the treatment that works best for you in the long run.", "Molar host", "Molar’s control tower. She makes sure every process is followed and the service is the same at either clinic, and she keeps the team together so everything flows day by day.", "Molar host", "Organized, with a memory that never fails. She arranges the schedule so everything runs without hiccups, and she chases the labs so your treatment doesn’t fall behind.", "I want them to treat me", "First, check yourself for free", "Two clinics in Ciudad Juárez.", "Pick the one closest to you. Both work the same way: same hours, same method, same guarantee.", "<span>Phone<\/span><b><a href=\"tel:+526561150715\" id=\"btn-tel-molar1\" data-conversion=\"true\">656 115 0715<\/a><\/b>", "<span>Monday to Friday<\/span><b>9:00 – 18:00<\/b>", "<span>Saturday<\/span><b>9:00 – 15:00<\/b>", "<span>Last appointment<\/span><b>1 hour before closing<\/b>", "<span>On Google<\/span><b>4.9 ★ · 180 reviews<\/b>", "Directions ↗", "<span>Phone<\/span><b><a href=\"tel:+526563462229\" id=\"btn-tel-molar2\" data-conversion=\"true\">656 346 2229<\/a><\/b>", "<span>Monday to Friday<\/span><b>9:00 – 18:00<\/b>", "<span>Saturday<\/span><b>9:00 – 15:00<\/b>", "<span>Last appointment<\/span><b>1 hour before closing<\/b>", "<span>On Google<\/span><b>4.9 ★ · 157 reviews<\/b>", "Directions ↗", "Common questions, straight answers.", "How much is the first visit?", "The Molar Consultation costs $1,000 MXN and includes the 50-point exam with a camera on screen, your Molar Path in traffic-light colors and a written estimate. If you start your treatment that same day, that $1,000 MXN is credited to your total.", "What if I only want one specific treatment?", "We'll do it, but first you go through the Molar Path. Many times “just one filling” hides something red that's worth seeing first. You decide with the full map in your hands.", "Can I pay without a credit card?", "Yes. You can pay in 6 to 12 biweekly installments without a credit card. Your installment amount is in writing in your Path, before you start.", "How long will my whole treatment take?", "It depends on your plan, but you know from day one: we give you your itinerary with dates, treatments and how long each appointment takes. We work fast and in order, with no treatments that drag on for months. If you're coming from the U.S., we can treat you within a week.", "What payment options and discounts do you have?", "We accept 6 to 12 biweekly installments without a credit card, credit or debit cards, cash and bank transfer. We also have discounts based on your treatment and how you pay: when you book, we'll tell you which ones apply to you.", "What guarantee do I get?", "The Molar Guarantee, in writing: what your treatment covers, for how long and what we do if something doesn't go as planned. We give it to you signed.", "Do you accept my U.S. dental insurance?", "Yes. We work with the main U.S. dental insurance companies. Before your appointment we review your policy and tell you what it covers and how much you'd pay. Coverage depends on each plan.", "Do you see patients from El Paso?", "Yes, we're in Ciudad Juárez, minutes from the border crossing. And not just from El Paso: patients also visit us from Denver, Albuquerque, Odessa, Dallas, Chicago, Santa Ana, California and anywhere in the U.S. Book on WhatsApp, go through your Molar Path, and in that same visit you leave with a plan, a price and dates.", "Book your Molar Path.", "Your spot is reserved on WhatsApp. Fill in your details, send us the message with one tap and we'll confirm your time.", "“We're waiting for you.”<span>Dr. Jorge López Juárez<\/span>", "Your name", "Your WhatsApp", "Location", "Whichever is closest to me", "What brings you in?", "I want my Molar Path (not sure what I need)", "I have a toothache", "Cleaning", "Braces / orthodontics", "Implant", "Smile design", "Check my U.S. dental insurance", "Other treatment", "When works for you?", "As soon as possible", "Weekday morning", "Weekday afternoon", "Saturday", "Privacy notice", "Your message, ready to send", "Send on WhatsApp", "Copy message", "Hours: Monday to Friday 9:00–18:00 and Saturday 9:00–15:00; last appointment 1 hour before closing. You can also call us: Molar 1 <a class=\"link\" href=\"tel:+526561150715\" id=\"btn-tel-molar1-agendar\" data-conversion=\"true\">656 115 0715<\/a> · Molar 2 <a class=\"link\" href=\"tel:+526563462229\" id=\"btn-tel-molar2-agendar\" data-conversion=\"true\">656 346 2229<\/a>.", "Ciudad Juárez, Chihuahua, Mexico<br/>Molar 1 Zaragoza · <a href=\"tel:+526561150715\" id=\"btn-tel-molar1-pie\" data-conversion=\"true\">+52 656 115 0715<\/a><br/>Molar 2 López Mateos · <a href=\"tel:+526563462229\" id=\"btn-tel-molar2-pie\" data-conversion=\"true\">+52 656 346 2229<\/a>", "Privacy notice", "Privacy notice", "Cookie policy", "Terms and legal notice", "Cookie preferences", "Dr. Jorge López Juárez, dental surgeon, National Autonomous University of Mexico (UNAM), professional license 6479048. Dr. Magaly Franco Bustamante, dental surgeon, National Autonomous University of Mexico (UNAM), professional license 6267669. Dr. Frida Alvarado, dental surgeon, Autonomous University of Ciudad Juárez (UACJ), professional license 13697469.", "If you have severe pain, facial swelling or fever, call us or go to the emergency room.", "© 2026 Molar Company Dental Group, S. de R.L. de C.V. Molar Company®, NexSmile® and Sonríe chingón® are registered trademarks.", "We use necessary cookies to run this site and, if you accept, Google and Meta measurement and advertising cookies to know which ads brought you here. We never send them your health data.", "Accept all", "Necessary only", "Settings", "Cookie policy", "Privacy notice", "Free self-check", "Book my Path", "<span aria-hidden=\"true\" class=\"scan-orb sm\"><\/span>Free self-check"];window.I18N_A=["Molar Company, go to top", "Molar Company", "Sections", "Idioma / Language", "NexSmile Method: Understand, Explain, Resolve", "UNAM crest", "Molar Company office with a dental chair and a screen to see your exam", "Previous reviews", "Next reviews", "Go to a group of reviews", "Video testimonial from a Molar Company patient who came in with jaw pain", "Video testimonial from Conny, a Molar Company orthodontics patient", "Video testimonial from Carlos, a Molar Company patient", "Video testimonial from a Molar Company patient", "Video testimonial from a Molar Company patient", "Smile after treatment at Molar Company, case 1", "Smile before treatment at Molar Company, case 1", "Slide to compare before and after, case 1", "Smile after treatment at Molar Company, case 2", "Smile before treatment at Molar Company, case 2", "Slide to compare before and after, case 2", "Smile after treatment at Molar Company, case 3", "Smile before treatment at Molar Company, case 3", "Slide to compare before and after, case 3", "Smile after treatment at Molar Company, case 4", "Smile before treatment at Molar Company, case 4", "Slide to compare before and after, case 4", "Dr. Jorge López Juárez treating a patient at Molar Company", "How we work", "Clinical photo of a patient's teeth at Molar Company", "Molar Company doctor wearing a cap embroidered “Doctor Chingón” in front of the office screen", "NexSmile Method by Molar Company", "Dr. Jorge López Juárez and Dr. Magaly Franco, creators of the NexSmile Method, in Black Magazine", "Dr. Jorge López Juárez on air in the radio booth", "Dr. Jorge López Juárez in the EXA booth", "Dr. Jorge López Juárez at EXA 98.3", "Molar Path steps", "Molar Company office with the “Sonríe Chingón, sin llorar en el sillón” sign", "Go to a group of insurance companies", "E.g. Laura Smith", "E.g. 915 000 0000", "Dr. Jorge López Juárez, Molar Company team", "Dr. Magaly Franco, Molar Company team", "Dr. Mauricio Carrillo, Molar Company team", "Dr. Frida Alvarado, Molar Company team", "Lesly, Molar Company team", "Diana, Molar Company team", "Close", "Molar Company storefront at Molar 1, Zaragoza", "Molar Company Dental Clinic storefront at night", "Dr. Jorge López Juárez welcoming you at the Molar Company office", "E.g. Mary Johnson", "E.g. 915 000 0000", "Smile chingón, no crying in the chair", "Legal notices", "Cookie notice", "Message us on WhatsApp"];</script>
 <script>window.LANG='es';window.T=function(es,en){return window.LANG==='en'?en:es;};window.onLang=[];
 // Medición: manda cada evento a Google Analytics y al Pixel de Meta cuando estén instalados (si no, no hace nada)
 window.dataLayer=window.dataLayer||[];
@@ -1409,6 +1440,7 @@ document.addEventListener('click',function(e){
   var a=e.target.closest('a');if(!a)return;
   if(a.id==='btn-whatsapp-flotante')track('whatsapp_click',{origen:'boton_flotante'});
   else if(a.id==='btn-whatsapp-otro-seguro')track('whatsapp_click',{origen:'otro_seguro'});
+  else if(a.id==='btn-whatsapp-connect')track('whatsapp_click',{origen:'connect'});
   else if((a.getAttribute('href')||'').indexOf('tel:')===0)track('llamada_click',{numero:a.getAttribute('href').slice(4)});
   else if(a.closest('.lang-sw'))return;
 });
@@ -1679,7 +1711,7 @@ document.addEventListener('focusout',function(){document.body.classList.remove('
         '<h3>Ready to start?</h3><p>11 one-tap questions. At the end you see your oral traffic light and what\'s worth checking first.</p>') +
       T('<div class="sc-meta"><span><b>2 min</b>duración</span><span><b>11</b>preguntas</span><span><b>Gratis</b>sin compromiso</span></div>',
         '<div class="sc-meta"><span><b>2 min</b>long</span><span><b>11</b>questions</span><span><b>Free</b>no obligation</span></div>') +
-      '<button type="button" class="btn btn-magenta" id="btn-nexscan-empezar" data-conversion="true">' + T('Empezar mi Consulta Digital','Start my Digital Checkup') + '</button></div>');
+      '<button type="button" class="btn btn-magenta" id="btn-nexscan-empezar" data-conversion="true">' + T('Empezar mi revisión','Start my self-check') + '</button></div>');
     document.getElementById('btn-nexscan-empezar').onclick = function(){ track('nexscan_inicio'); st.i = 0; question(); };
   }
   function question(){
@@ -2021,6 +2053,12 @@ document.querySelectorAll('.ba-slider').forEach(function(sl){
   new MutationObserver(lbl).observe(opts,{attributes:true,attributeFilter:['hidden']});onLang.push(lbl);
   if(!window.MOLAR_CONSENT)setTimeout(function(){show(false);},600);
 })();
+</script>
+<script>
+// NexSmile Connect: el mensaje de WhatsApp va en el idioma de la página
+(function(){var a=document.getElementById('btn-whatsapp-connect');if(!a)return;
+function upd(){a.href='https://wa.me/526563462229?text='+encodeURIComponent(T('Hola Molar Company, vengo de Estados Unidos y quiero armar mi itinerario dental con NexSmile Connect.','Hi Molar Company (English, please). I\'m coming from the U.S. and I\'d like to plan my dental itinerary with NexSmile Connect.'));}
+upd();onLang.push(upd);})();
 </script>
 </body>
 </html>
